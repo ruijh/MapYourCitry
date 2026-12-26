@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>一图游西安 · 四季景点地图</title>
+  <link rel="stylesheet" href="../src/xian.css">
+</head>
+<body>
+<div class="return-bar"><a href="../index.html">‹ 一图游50城</a><a href="../credits.html">图片与资料</a></div>
+  <header class="masthead">
+    <div class="mast-inner">
+      <div class="brand">
+        <p class="cityline"><span>陕西</span> / <span>XI’AN</span></p>
+        <h1>一图游西安</h1>
+        <p class="edition">四季景点地图 <span>·</span> 40 处景点</p>
+      </div>
+      <nav class="page-links" aria-label="页内导览">
+        <a href="#guide">景点地图</a><a href="#seasons">四季看点</a><a href="#routes">三条游线</a>
+      </nav>
+      <button class="mast-caption" type="button" data-open-spot="6">城墙护城河春色 <span>AI 示意</span></button>
+    </div>
+  </header>
+  <main class="app">
+    <div class="toolbar" id="guide">
+      <nav class="tabs" id="map-tabs" aria-label="地图视图"></nav>
+      <div class="find" role="search">
+        <label class="search" for="spot-search">
+          <span class="sr-only">搜索景点</span>
+          <input id="spot-search" type="search" placeholder="搜索景点、别名或编号" autocomplete="off" enterkeyhint="search" aria-controls="side-panel">
+        </label>
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters">筛选</button>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <label for="filter-area">所在区县<select id="filter-area"></select></label>
+        <label for="filter-season">海报四季看点<select id="filter-season"></select></label>
+        <div class="filter-actions">
+          <output id="filter-output"></output>
+          <button class="filter-reset" id="reset-filters" type="button">清除筛选</button>
+        </div>
+      </div>
+    </div>
+    <div class="layout">
+      <section class="map-stage" aria-label="景点地图">
+        <div class="map-window" id="map-window" role="group" tabindex="0" aria-describedby="map-keyboard-help">
+          <img class="map-image" id="map-image" alt="" draggable="false">
+          <button class="map-region" id="map-region" type="button" hidden><span class="region-label"></span></button>
+          <div class="map-markers" id="map-markers"></div>
+        </div>
+        <span class="compass" aria-hidden="true">北</span>
+        <span class="scale-bar" id="scale-bar" aria-hidden="true"></span>
+        <div class="map-controls" aria-label="地图缩放">
+          <button id="zoom-in" type="button" aria-label="放大地图">+</button>
+          <button id="zoom-out" type="button" aria-label="缩小地图">−</button>
+          <button class="reset-view" id="reset-view" type="button" aria-label="复位地图">复位</button>
+        </div>
+        <span class="attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> / <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a><span id="relief-credit"> · <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">地形 Mapzen / SRTM</a></span></span>
+      </section>
+      <aside class="side-panel" id="side-panel" aria-labelledby="panel-title">
+        <button class="sheet-handle" id="sheet-handle" type="button" aria-label="展开面板" aria-expanded="false"></button>
+        <div class="panel-top">
+          <h2 class="panel-title" id="panel-title" tabindex="-1"></h2>
+          <button class="close-panel" id="close-panel" type="button" aria-label="关闭面板">×</button>
+        </div>
+        <div class="panel-content" id="panel-content"></div>
+      </aside>
+    </div>
+    <footer class="map-footer">
+      <p id="view-status"></p>
+      <span class="gesture-tip">拖动平移 · 滚轮或双指缩放</span>
+      <button class="open-sheet" id="open-sheet" type="button" aria-expanded="false" aria-controls="side-panel">景点索引</button>
+    </footer>
+    <section class="xa-block" id="seasons" aria-labelledby="xa-season-title"><header class="xa-sechead"><h2 id="xa-season-title">四季看点</h2><small>AI 配图示意</small></header><div class="xa-seasons"><article><header class="xa-season-head"><h3>春</h3><span>3—5 月</span></header><button type="button" class="xa-photo" data-open-spot="22" aria-label="青龙寺樱花，查看青龙寺遗址景区介绍"><img loading="lazy" decoding="async" width="680" height="332" src="../assets/41/extra-2.webp" alt="青龙寺院里的樱花与殿宇"><span class="xa-photo-name">青龙寺樱花</span></button><div class="xa-links"><button type="button" class="xa-link" data-open-spot="18" aria-label="大雁塔春花，查看大雁塔介绍">大雁塔春花</button><button type="button" class="xa-link" data-open-spot="6" aria-label="护城河新柳，查看西安城墙·永宁门介绍">护城河新柳</button></div></article><article><header class="xa-season-head"><h3>夏</h3><span>6—8 月</span></header><button type="button" class="xa-photo" data-open-spot="21" aria-label="曲江池赏荷，查看曲江池遗址公园介绍"><img loading="lazy" decoding="async" width="680" height="332" src="../assets/41/extra-3.webp" alt="曲江池的荷花与水榭"><span class="xa-photo-name">曲江池赏荷</span></button><div class="xa-links"><button type="button" class="xa-link" data-open-spot="19" aria-label="大唐不夜城夜游，查看大唐不夜城介绍">大唐不夜城夜游</button><button type="button" class="xa-link" data-open-spot="33" aria-label="华清宫九龙湖，查看华清宫介绍">华清宫九龙湖</button></div></article><article><header class="xa-season-head"><h3>秋</h3><span>9—11 月</span></header><button type="button" class="xa-photo" data-open-spot="18" aria-label="大雁塔秋色，查看大雁塔介绍"><img loading="lazy" decoding="async" width="680" height="332" src="../assets/41/extra-4.webp" alt="秋日金叶映衬的大雁塔"><span class="xa-photo-name">大雁塔秋色</span></button><div class="xa-links"><button type="button" class="xa-link" data-open-spot="35" aria-label="翠华山彩林，查看翠华山景区介绍">翠华山彩林</button><button type="button" class="xa-link" data-open-spot="14" aria-label="小雁塔银杏，查看小雁塔介绍">小雁塔银杏</button></div></article><article><header class="xa-season-head"><h3>冬</h3><span>12—2 月</span></header><button type="button" class="xa-photo" data-open-spot="6" aria-label="永宁门雪景，查看西安城墙·永宁门介绍"><img loading="lazy" decoding="async" width="680" height="332" src="../assets/41/extra-5.webp" alt="雪后的永宁门城楼与城墙"><span class="xa-photo-name">永宁门雪景</span></button><div class="xa-links"><button type="button" class="xa-link" data-open-spot="17" aria-label="陕历博唐三彩，查看陕西历史博物馆本馆介绍">陕历博唐三彩</button><button type="button" class="xa-link" data-open-spot="31" aria-label="兵马俑一号坑，查看秦始皇兵马俑博物馆介绍">兵马俑一号坑</button></div></article></div></section><section class="xa-block" id="routes" aria-labelledby="xa-route-title"><header class="xa-sechead"><h2 id="xa-route-title">三条游线</h2></header><div class="xa-routes"><article><h3 class="xa-route-title">城墙下逛老城</h3><p class="xa-route-note">半日 · 步行</p><ol class="xa-stops"><li><button type="button" class="xa-link" data-open-spot="6" aria-label="永宁门，查看西安城墙·永宁门介绍">永宁门<small>C06</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="8" aria-label="碑林，查看西安碑林博物馆介绍">碑林<small>C08</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="1" aria-label="钟楼，查看西安钟楼介绍">钟楼<small>C01</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="2" aria-label="鼓楼，查看西安鼓楼介绍">鼓楼<small>C02</small></button></li></ol></article><article><h3 class="xa-route-title">从唐代珍宝到长安夜色</h3><p class="xa-route-note">一日 · 步行与短途接驳</p><ol class="xa-stops"><li><button type="button" class="xa-link" data-open-spot="17" aria-label="陕历博，查看陕西历史博物馆本馆介绍">陕历博<small>B02</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="18" aria-label="大雁塔，查看大雁塔介绍">大雁塔<small>B03</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="19" aria-label="大唐不夜城，查看大唐不夜城介绍">大唐不夜城<small>B04</small></button></li></ol></article><article><h3 class="xa-route-title">骊山脚下访秦唐</h3><p class="xa-route-note">一日 · 临潼区内接驳</p><ol class="xa-stops"><li><button type="button" class="xa-link" data-open-spot="31" aria-label="兵马俑，查看秦始皇兵马俑博物馆介绍">兵马俑<small>A01</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="32" aria-label="丽山园，查看秦始皇帝陵遗址公园·丽山园介绍">丽山园<small>A02</small></button></li><li><span class="xa-dir" aria-hidden="true">→</span><button type="button" class="xa-link" data-open-spot="33" aria-label="华清宫，查看华清宫介绍">华清宫<small>A03</small></button></li></ol></article></div></section>
+    <p class="sr-only" id="map-keyboard-help">用方向键移动地图，加号和减号缩放，Home 键复位。</p>
+    <p class="sr-only" id="announcement" role="status"></p>
+  </main>
+  <script src="../data/41.js"></script>
+  <script src="../src/xian.js"></script>
+</body>
+</html>

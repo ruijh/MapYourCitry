@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一图游50城 · 宜居城市互动导览</title>
+<style>
+:root{--ink:#122f2e;--teal:#125b50;--sub:#55716c;--line:#d7e1dc;--red:#b53f31;--bg:#f5f7f2;--serif:'Songti SC',STSong,SimSun,serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.6 system-ui,'PingFang SC','Microsoft YaHei',sans-serif}
+header{background:#103f3a;isolation:isolate;color:#f6f6e9;position:relative;overflow:hidden}
+header:before{position:absolute;content:'';inset:0 0 0 36%;background:url(assets/covers/00.webp) 52% 52%/cover;filter:grayscale(90%);mix-blend-mode:screen;opacity:.28;z-index:-2}
+header:after{content:'';inset:0;position:absolute;background:linear-gradient(95deg,#103f3a 37%,#103f3a8c 73%,#103f3a30);z-index:-1}
+header div,main,nav,footer{width:min(1320px,92%);margin:auto}
+header div{padding:36px 0 32px;position:relative}a{color:inherit}header a{color:#c4dfd4;font-size:13px;text-underline-offset:4px;text-decoration-color:#95b4aa87}
+.title{display:flex;align-items:center;gap:14px}h1{font:700 clamp(38px,5vw,72px)/1.16 var(--serif);margin:8px 0 16px;letter-spacing:.035em}
+h1 span{font-family:Georgia,serif;font-weight:400;letter-spacing:-.05em;color:#fddda7;margin:0 .11em}
+.seal{display:grid;grid-template-columns:1fr 1fr;line-height:1.1;background:var(--red);color:#fff5df;padding:5px;box-shadow:inset 0 0 0 1.5px #fbe1bc;border:2px solid var(--red);font:700 17px/1.15 var(--serif);border-radius:6px;transform:rotate(-4deg)}
+header p{font-size:14px;margin:0 0 6px;color:#ebf5ef;letter-spacing:.04em}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;color:#bfdbcc}
+.counts{position:absolute;right:0;bottom:37px;border-left:1px solid #e7fcf94a;padding:0 0 3px 28px;font-size:13px;letter-spacing:.12em;color:#e8f4ea}
+.counts strong{font:400 44px/1.1 Georgia;letter-spacing:0;display:block;color:white;margin-bottom:5px}
+nav{display:flex;gap:18px;align-items:center;padding:25px 0 18px;flex-wrap:wrap}
+label{display:flex;align-items:center;gap:12px;background:white;border:1px solid #c6d6ce;border-radius:10px;width:min(450px,58%);padding:0 12px 0 17px;min-height:48px}
+label:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+label:before{content:'';width:12px;height:12px;border:2px solid var(--teal);border-radius:50%}
+label:after{content:'';position:absolute;transform:translate(12px,7px) rotate(45deg);height:2px;width:7px;background:var(--teal)}
+input,button{font:inherit;color:inherit}input{min-width:0;flex:1;outline:none;border:0;padding:10px 3px;background:none;font-size:15px}
+button{border:0;background:transparent;padding:6px;cursor:pointer;color:var(--teal);font-size:13px}
+output{color:var(--sub);font-size:14px}nav a{margin-left:auto;color:var(--teal);font-size:14px;text-underline-offset:4px}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}
+article{min-width:0;background:white;box-shadow:0 1px 4px #163c3405;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .2s}
+article:hover{box-shadow:0 5px 18px #22442e14;border-color:#a9bfb4}
+.entry{display:block;text-decoration:none;color:inherit}
+.entry:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
+.pic{position:relative;aspect-ratio:1.95;overflow:hidden;background:#d8e6e0}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.entry:hover img{transform:scale(1.04)}
+.rank{position:absolute;top:11px;left:12px;background:#103e39eb;color:white;padding:6px 9px;border:1px solid #ffffff70;font:600 17px/1 Georgia;border-radius:6px;letter-spacing:.02em}
+article:nth-child(-n+3) .rank{background:#a43728f0}
+.info{padding:14px 16px 13px}.head,.foot{display:flex;justify-content:space-between;align-items:center;gap:5px}
+h2{font:700 26px/1.35 var(--serif);letter-spacing:.04em;margin:0}
+.head small{font:500 12px/1.3 system-ui;color:var(--sub);margin-left:9px;letter-spacing:0}
+.score{font-size:11px;color:var(--sub);white-space:nowrap}.score b{font:600 18px Georgia;color:var(--teal);margin-left:5px}
+.foot{margin-top:9px;color:var(--sub);font-size:13px}
+.foot b{color:var(--teal);font-weight:600}a:hover .foot b{text-decoration:underline;text-underline-offset:4px}
+.match{display:block;padding:11px 16px;border-top:1px solid #e2eae5;color:var(--teal);text-decoration:none;font-size:13px}
+.match:hover{background:#edf5f1}.match span{float:right}
+footer{margin-top:30px;padding:18px 0 32px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+footer p{margin:0 0 5px}
+#none{text-align:center;font-size:15px;padding:10vh 0}
+@media(max-width:1130px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.counts{right:1%}}
+@media(max-width:870px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.counts{display:none}.eyebrow{font-size:11px}header div{padding:26px 0 22px}nav{gap:10px}}
+@media(max-width:630px){header:before{inset:0 0 0 5%}header:after{background:linear-gradient(90deg,#103f3afc,#103f3a60)}h1{font-size:40px}.title{gap:10px}.seal{font-size:12px;padding:4px}header p{font-size:12px;letter-spacing:0}header a{font-size:11px}label{width:100%}input{font-size:16px}nav{padding:16px 0 12px}nav a,output{font-size:12px}#grid{gap:12px 10px}.pic{aspect-ratio:1.42}.rank{top:6px;left:6px;font-size:14px;padding:4px 6px}.info{padding:10px}.head{align-items:start;flex-direction:column;gap:3px}h2{font-size:21px}.head small{font-size:10px;margin-left:6px}.foot{font-size:11px;margin-top:6px}.score b{font-size:16px}.match{font-size:12px;padding:10px}.foot b{font-size:0}.foot b:after{content:'看地图 ›';font-size:11px}}
+@media(max-width:355px){#grid{grid-template-columns:1fr}.pic{aspect-ratio:2}.head{flex-direction:row;align-items:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+nav a + a{margin-left:0}@media(max-width:630px){nav{gap:7px}nav a{font-size:11px}output{font-size:11px}}</style></head>
+<body><header><div>
+<span class="eyebrow">MapYourCitry　/　宜居城市互动导览</span>
+<div class="title"><h1>一图游<span>50</span>城</h1><span class="seal" aria-hidden="true"><i>山</i><i>水</i><i>人</i><i>文</i></span></div>
+<p>选一座城，点地图上的景点看图片和介绍。</p>
+<a href="https://www.cppps.com/indices/livable.html" target="_blank" rel="noopener">2026年10月20日　CPPPS 中国城市宜居指数 ↗</a>
+<aside class="counts"><strong>1,236</strong>处景点 · 互动地图</aside>
+</div></header>
+<nav><label><input aria-label="搜索城市或景点" placeholder="城市、景点、省份、拼音或排名" type="search" autocomplete="off"><button>清空</button></label>
+<output aria-live="polite">50 座城市</output><a href="compare.html">32 张配图新旧对照</a><a href="credits.html">图片与资料说明 ↗</a></nav>
+<main><section id="grid"><article data-rank="1"><a href="cities/01.html" class="entry" aria-label="一图游昆明，第1名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/01.jpg" alt="教场中路蓝花楹" decoding="async"><span class="rank">01</span></div>
+ <div class="info"><div class="head"><h2>昆明<small>云南</small></h2><span class="score">宜居指数<b>42.50</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="2"><a href="cities/02.html" class="entry" aria-label="一图游贵阳，第2名，21处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/02.jpg" alt="甲秀楼" decoding="async"><span class="rank">02</span></div>
+ <div class="info"><div class="head"><h2>贵阳<small>贵州</small></h2><span class="score">宜居指数<b>40.21</b></span></div><div class="foot"><span>21 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="3"><a href="cities/03.html" class="entry" aria-label="一图游南宁，第3名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/03.jpg" alt="青秀山" decoding="async"><span class="rank">03</span></div>
+ <div class="info"><div class="head"><h2>南宁<small>广西</small></h2><span class="score">宜居指数<b>39.70</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="4"><a href="cities/04.html" class="entry" aria-label="一图游广州，第4名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/04.jpg" alt="广州塔" decoding="async"><span class="rank">04</span></div>
+ <div class="info"><div class="head"><h2>广州<small>广东</small></h2><span class="score">宜居指数<b>37.68</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="5"><a href="cities/05.html" class="entry" aria-label="一图游福州，第5名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/05.jpg" alt="三坊七巷" decoding="async"><span class="rank">05</span></div>
+ <div class="info"><div class="head"><h2>福州<small>福建</small></h2><span class="score">宜居指数<b>35.27</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="6"><a href="cities/06.html" class="entry" aria-label="一图游南昌，第6名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/06.jpg" alt="滕王阁" decoding="async"><span class="rank">06</span></div>
+ <div class="info"><div class="head"><h2>南昌<small>江西</small></h2><span class="score">宜居指数<b>35.22</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="7"><a href="cities/07.html" class="entry" aria-label="一图游大连，第7名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/07.jpg" alt="北大桥" decoding="async"><span class="rank">07</span></div>
+ <div class="info"><div class="head"><h2>大连<small>辽宁</small></h2><span class="score">宜居指数<b>34.62</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="8"><a href="cities/08.html" class="entry" aria-label="一图游海口，第8名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/08.jpg" alt="骑楼老街" decoding="async"><span class="rank">08</span></div>
+ <div class="info"><div class="head"><h2>海口<small>海南</small></h2><span class="score">宜居指数<b>33.66</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="9"><a href="cities/09.html" class="entry" aria-label="一图游泉州，第9名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/09.jpg" alt="开元寺塔" decoding="async"><span class="rank">09</span></div>
+ <div class="info"><div class="head"><h2>泉州<small>福建</small></h2><span class="score">宜居指数<b>33.34</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="10"><a href="cities/10.html" class="entry" aria-label="一图游成都，第10名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/10.jpg" alt="安顺廊桥" decoding="async"><span class="rank">10</span></div>
+ <div class="info"><div class="head"><h2>成都<small>四川</small></h2><span class="score">宜居指数<b>33.14</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="11"><a href="cities/11.html" class="entry" aria-label="一图游珠海，第11名，19处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/11.jpg" alt="凤凰山远眺" decoding="async"><span class="rank">11</span></div>
+ <div class="info"><div class="head"><h2>珠海<small>广东</small></h2><span class="score">宜居指数<b>32.71</b></span></div><div class="foot"><span>19 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="12"><a href="cities/12.html" class="entry" aria-label="一图游长沙，第12名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/12.jpg" alt="岳麓山与橘子洲" decoding="async"><span class="rank">12</span></div>
+ <div class="info"><div class="head"><h2>长沙<small>湖南</small></h2><span class="score">宜居指数<b>31.53</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="13"><a href="cities/13.html" class="entry" aria-label="一图游台州，第13名，22处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/13.jpg" alt="台州府城墙" decoding="async"><span class="rank">13</span></div>
+ <div class="info"><div class="head"><h2>台州<small>浙江</small></h2><span class="score">宜居指数<b>30.92</b></span></div><div class="foot"><span>22 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="14"><a href="cities/14.html" class="entry" aria-label="一图游合肥，第14名，22处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/14.jpg" alt="包公园" decoding="async"><span class="rank">14</span></div>
+ <div class="info"><div class="head"><h2>合肥<small>安徽</small></h2><span class="score">宜居指数<b>30.10</b></span></div><div class="foot"><span>22 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="15"><a href="cities/15.html" class="entry" aria-label="一图游青岛，第15名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/15.jpg" alt="栈桥" decoding="async"><span class="rank">15</span></div>
+ <div class="info"><div class="head"><h2>青岛<small>山东</small></h2><span class="score">宜居指数<b>28.61</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="16"><a href="cities/16.html" class="entry" aria-label="一图游武汉，第16名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/16.jpg" alt="武汉长江大桥" decoding="async"><span class="rank">16</span></div>
+ <div class="info"><div class="head"><h2>武汉<small>湖北</small></h2><span class="score">宜居指数<b>28.56</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="17"><a href="cities/17.html" class="entry" aria-label="一图游中山，第17名，17处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/17.jpg" alt="孙文西路" decoding="async"><span class="rank">17</span></div>
+ <div class="info"><div class="head"><h2>中山<small>广东</small></h2><span class="score">宜居指数<b>27.88</b></span></div><div class="foot"><span>17 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="18"><a href="cities/18.html" class="entry" aria-label="一图游厦门，第18名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/18.jpg" alt="菽庄花园" decoding="async"><span class="rank">18</span></div>
+ <div class="info"><div class="head"><h2>厦门<small>福建</small></h2><span class="score">宜居指数<b>27.19</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="19"><a href="cities/19.html" class="entry" aria-label="一图游南京，第19名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/19.jpg" alt="夫子庙" decoding="async"><span class="rank">19</span></div>
+ <div class="info"><div class="head"><h2>南京<small>江苏</small></h2><span class="score">宜居指数<b>27.18</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="20"><a href="cities/20.html" class="entry" aria-label="一图游杭州，第20名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/20.jpg" alt="西湖全景" decoding="async"><span class="rank">20</span></div>
+ <div class="info"><div class="head"><h2>杭州<small>浙江</small></h2><span class="score">宜居指数<b>27.17</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="21"><a href="cities/21.html" class="entry" aria-label="一图游苏州，第21名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/21.jpg" alt="拙政园" decoding="async"><span class="rank">21</span></div>
+ <div class="info"><div class="head"><h2>苏州<small>江苏</small></h2><span class="score">宜居指数<b>26.86</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="22"><a href="cities/22.html" class="entry" aria-label="一图游重庆，第22名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/22.jpg" alt="两江城景" decoding="async"><span class="rank">22</span></div>
+ <div class="info"><div class="head"><h2>重庆</h2><span class="score">宜居指数<b>26.56</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="23"><a href="cities/23.html" class="entry" aria-label="一图游南通，第23名，17处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/23.jpg" alt="濠河" decoding="async"><span class="rank">23</span></div>
+ <div class="info"><div class="head"><h2>南通<small>江苏</small></h2><span class="score">宜居指数<b>25.96</b></span></div><div class="foot"><span>17 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="24"><a href="cities/24.html" class="entry" aria-label="一图游沈阳，第24名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/24.jpg" alt="浑河两岸" decoding="async"><span class="rank">24</span></div>
+ <div class="info"><div class="head"><h2>沈阳<small>辽宁</small></h2><span class="score">宜居指数<b>25.57</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="25"><a href="cities/25.html" class="entry" aria-label="一图游北京，第25名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/25.jpg" alt="景山望故宫" decoding="async"><span class="rank">25</span></div>
+ <div class="info"><div class="head"><h2>北京</h2><span class="score">宜居指数<b>25.17</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="26"><a href="cities/26.html" class="entry" aria-label="一图游温州，第26名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/26.jpg" alt="江心屿东塔" decoding="async"><span class="rank">26</span></div>
+ <div class="info"><div class="head"><h2>温州<small>浙江</small></h2><span class="score">宜居指数<b>25.10</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="27"><a href="cities/27.html" class="entry" aria-label="一图游嘉兴，第27名，20处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/27.jpg" alt="乌镇" decoding="async"><span class="rank">27</span></div>
+ <div class="info"><div class="head"><h2>嘉兴<small>浙江</small></h2><span class="score">宜居指数<b>24.56</b></span></div><div class="foot"><span>20 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="28"><a href="cities/28.html" class="entry" aria-label="一图游绍兴，第28名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/28.jpg" alt="鉴湖" decoding="async"><span class="rank">28</span></div>
+ <div class="info"><div class="head"><h2>绍兴<small>浙江</small></h2><span class="score">宜居指数<b>24.56</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="29"><a href="cities/29.html" class="entry" aria-label="一图游宁波，第29名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/29.jpg" alt="三江口" decoding="async"><span class="rank">29</span></div>
+ <div class="info"><div class="head"><h2>宁波<small>浙江</small></h2><span class="score">宜居指数<b>24.41</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="30"><a href="cities/30.html" class="entry" aria-label="一图游佛山，第30名，15处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/30.jpg" alt="佛山祖庙" decoding="async"><span class="rank">30</span></div>
+ <div class="info"><div class="head"><h2>佛山<small>广东</small></h2><span class="score">宜居指数<b>23.58</b></span></div><div class="foot"><span>15 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="31"><a href="cities/31.html" class="entry" aria-label="一图游哈尔滨，第31名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/31.jpg" alt="冰灯" decoding="async"><span class="rank">31</span></div>
+ <div class="info"><div class="head"><h2>哈尔滨<small>黑龙江</small></h2><span class="score">宜居指数<b>23.29</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="32"><a href="cities/32.html" class="entry" aria-label="一图游济南，第32名，115处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/32.webp" alt="大明湖" decoding="async"><span class="rank">32</span></div>
+ <div class="info"><div class="head"><h2>济南<small>山东</small></h2><span class="score">宜居指数<b>23.26</b></span></div><div class="foot"><span>115 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="33"><a href="cities/33.html" class="entry" aria-label="一图游长春，第33名，20处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/33.jpg" alt="北湖湿地公园" decoding="async"><span class="rank">33</span></div>
+ <div class="info"><div class="head"><h2>长春<small>吉林</small></h2><span class="score">宜居指数<b>23.13</b></span></div><div class="foot"><span>20 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="34"><a href="cities/34.html" class="entry" aria-label="一图游无锡，第34名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/34.jpg" alt="南长街" decoding="async"><span class="rank">34</span></div>
+ <div class="info"><div class="head"><h2>无锡<small>江苏</small></h2><span class="score">宜居指数<b>22.90</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="35"><a href="cities/35.html" class="entry" aria-label="一图游东莞，第35名，21处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/35.jpg" alt="可园" decoding="async"><span class="rank">35</span></div>
+ <div class="info"><div class="head"><h2>东莞<small>广东</small></h2><span class="score">宜居指数<b>22.68</b></span></div><div class="foot"><span>21 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="36"><a href="cities/36.html" class="entry" aria-label="一图游常州，第36名，17处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/36.jpg" alt="天宁寺" decoding="async"><span class="rank">36</span></div>
+ <div class="info"><div class="head"><h2>常州<small>江苏</small></h2><span class="score">宜居指数<b>22.56</b></span></div><div class="foot"><span>17 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="37"><a href="cities/37.html" class="entry" aria-label="一图游天津，第37名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/37.jpg" alt="天津城景" decoding="async"><span class="rank">37</span></div>
+ <div class="info"><div class="head"><h2>天津</h2><span class="score">宜居指数<b>22.42</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="38"><a href="cities/38.html" class="entry" aria-label="一图游上海，第38名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/38.jpg" alt="陆家嘴" decoding="async"><span class="rank">38</span></div>
+ <div class="info"><div class="head"><h2>上海</h2><span class="score">宜居指数<b>21.88</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="39"><a href="cities/39.html" class="entry" aria-label="一图游郑州，第39名，20处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/39.jpg" alt="二七纪念塔" decoding="async"><span class="rank">39</span></div>
+ <div class="info"><div class="head"><h2>郑州<small>河南</small></h2><span class="score">宜居指数<b>21.52</b></span></div><div class="foot"><span>20 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="40"><a href="cities/40.html" class="entry" aria-label="一图游石家庄，第40名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/40.jpg" alt="赵州桥" decoding="async"><span class="rank">40</span></div>
+ <div class="info"><div class="head"><h2>石家庄<small>河北</small></h2><span class="score">宜居指数<b>21.10</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="41"><a href="cities/41.html" class="entry" aria-label="一图游西安，第41名，40处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/41.webp" alt="秦始皇兵马俑一号坑" decoding="async"><span class="rank">41</span></div>
+ <div class="info"><div class="head"><h2>西安<small>陕西</small></h2><span class="score">宜居指数<b>20.27</b></span></div><div class="foot"><span>40 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="42"><a href="cities/42.html" class="entry" aria-label="一图游太原，第42名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/42.jpg" alt="晋祠" decoding="async"><span class="rank">42</span></div>
+ <div class="info"><div class="head"><h2>太原<small>山西</small></h2><span class="score">宜居指数<b>18.26</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="43"><a href="cities/43.html" class="entry" aria-label="一图游呼和浩特，第43名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/43.jpg" alt="大召寺" decoding="async"><span class="rank">43</span></div>
+ <div class="info"><div class="head"><h2>呼和浩特<small>内蒙古</small></h2><span class="score">宜居指数<b>17.34</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="44"><a href="cities/44.html" class="entry" aria-label="一图游徐州，第44名，18处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/44.jpg" alt="云龙湖" decoding="async"><span class="rank">44</span></div>
+ <div class="info"><div class="head"><h2>徐州<small>江苏</small></h2><span class="score">宜居指数<b>16.77</b></span></div><div class="foot"><span>18 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="45"><a href="cities/45.html" class="entry" aria-label="一图游银川，第45名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/45.jpg" alt="鼓楼" decoding="async"><span class="rank">45</span></div>
+ <div class="info"><div class="head"><h2>银川<small>宁夏</small></h2><span class="score">宜居指数<b>16.03</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="46"><a href="cities/46.html" class="entry" aria-label="一图游深圳，第46名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/46.jpg" alt="福田中轴" decoding="async"><span class="rank">46</span></div>
+ <div class="info"><div class="head"><h2>深圳<small>广东</small></h2><span class="score">宜居指数<b>15.27</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="47"><a href="cities/47.html" class="entry" aria-label="一图游拉萨，第47名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/47.jpg" alt="布达拉宫远眺" decoding="async"><span class="rank">47</span></div>
+ <div class="info"><div class="head"><h2>拉萨<small>西藏</small></h2><span class="score">宜居指数<b>15.25</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="48"><a href="cities/48.html" class="entry" aria-label="一图游乌鲁木齐，第48名，23处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/48.jpg" alt="乌鲁木齐雪景" decoding="async"><span class="rank">48</span></div>
+ <div class="info"><div class="head"><h2>乌鲁木齐<small>新疆</small></h2><span class="score">宜居指数<b>12.52</b></span></div><div class="foot"><span>23 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="49"><a href="cities/49.html" class="entry" aria-label="一图游兰州，第49名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/49.jpg" alt="黄河两岸" decoding="async"><span class="rank">49</span></div>
+ <div class="info"><div class="head"><h2>兰州<small>甘肃</small></h2><span class="score">宜居指数<b>12.29</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article><article data-rank="50"><a href="cities/50.html" class="entry" aria-label="一图游西宁，第50名，24处景点">
+ <div class="pic"><img loading="lazy" src="assets/covers/50.jpg" alt="塔尔寺" decoding="async"><span class="rank">50</span></div>
+ <div class="info"><div class="head"><h2>西宁<small>青海</small></h2><span class="score">宜居指数<b>10.86</b></span></div><div class="foot"><span>24 处景点</span><b>查看地图　→</b></div></div></a></article></section><p id="none" hidden>没有找到匹配项，试试景点简称或城市名。</p></main>
+<footer><p><a href="https://github.com/ruijh/MapYourCitry" target="_blank" rel="noopener">GitHub · MapYourCitry ↗</a></p><p>名次为 CPPPS 所选 50 座城市中的排名。济南、西安保留各自的导览布局。</p>
+<p>地图标记为参考位置。部分景点采用 AI 场景示意图或原站照片外链，实地开放及预约安排请以景区公告为准。</p></footer>
+<script src="src/index.js"></script></body></html>

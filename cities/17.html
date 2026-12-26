@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>一图游中山</title>
+  <link rel="stylesheet" href="../src/guide.css">
+</head>
+<body>
+  <main class="app">
+    <header class="masthead">
+      <div class="brand">
+        <span class="seal" aria-hidden="true">17</span>
+        <div>
+          <h1>一图游中山</h1>
+          <p><a href="../index.html">‹ 50 城目录</a><span class="instruction">点击景点查看图文</span></p>
+        </div>
+      </div>
+      <dl class="scope" aria-label="导览范围">
+        <div><dt>处景点</dt><dd id="spot-count"></dd></div>
+        <div><dt>个片区</dt><dd id="area-count"></dd></div>
+      </dl>
+    </header>
+    <div class="toolbar">
+      <nav class="tabs" id="map-tabs" aria-label="地图视图"></nav>
+      <div class="find" role="search">
+        <label class="search" for="spot-search">
+          <span class="sr-only">搜索景点</span>
+          <input id="spot-search" type="search" placeholder="搜索景点、别名或编号" autocomplete="off" enterkeyhint="search" aria-controls="side-panel">
+        </label>
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters">筛选</button>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <label for="filter-area">片区<select id="filter-area"></select></label>
+        <label for="filter-season">四季看点<select id="filter-season"></select></label>
+        <div class="filter-actions">
+          <output id="filter-output"></output>
+          <button class="filter-reset" id="reset-filters" type="button">清除筛选</button>
+        </div>
+      </div>
+    </div>
+    <div class="layout">
+      <section class="map-stage" aria-label="景点地图">
+        <div class="map-window" id="map-window" role="group" tabindex="0" aria-describedby="map-keyboard-help">
+          <img class="map-image" id="map-image" alt="" draggable="false">
+          <button class="map-region" id="map-region" type="button" hidden><span class="region-label"></span></button>
+          <div class="map-markers" id="map-markers"></div>
+        </div>
+        <span class="compass" aria-hidden="true">北</span>
+        <div class="map-controls" aria-label="地图缩放">
+          <button id="zoom-in" type="button" aria-label="放大地图">+</button>
+          <button id="zoom-out" type="button" aria-label="缩小地图">−</button>
+          <button class="reset-view" id="reset-view" type="button" aria-label="复位地图">复位</button>
+        </div>
+        <span class="attribution"><a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap 贡献者</a></span>
+      </section>
+      <aside class="side-panel" id="side-panel" aria-labelledby="panel-title">
+        <button class="sheet-handle" id="sheet-handle" type="button" aria-label="展开面板" aria-expanded="false"></button>
+        <div class="panel-top">
+          <h2 class="panel-title" id="panel-title" tabindex="-1"></h2>
+          <button class="close-panel" id="close-panel" type="button" aria-label="关闭面板">×</button>
+        </div>
+        <div class="panel-content" id="panel-content"></div>
+      </aside>
+    </div>
+    <footer class="map-footer">
+      <p id="view-status"></p><a class="ranking" href="https://www.cppps.com/indices/livable.html" target="_blank" rel="noopener">2026年10月20日　CPPPS 中国城市宜居指数　排名第 17 名</a>
+      <button class="open-sheet" id="open-sheet" type="button" aria-expanded="false" aria-controls="side-panel">景点索引</button>
+    </footer>
+    <p class="sr-only" id="map-keyboard-help">用方向键移动地图，加号和减号缩放，Home 键复位。</p>
+    <p class="sr-only" id="announcement" role="status"></p>
+  </main><dialog id="viewer" aria-label="查看大图"><img alt=""><p></p><button aria-label="关闭大图">×</button></dialog>
+  <script src="../data/17.js"></script>
+  <script src="../src/guide.js"></script>
+</body>
+</html>
