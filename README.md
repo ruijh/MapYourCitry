@@ -1,6 +1,6 @@
 # MapYourCitry · 一图游 50 城
 
-[打开互动地图](https://ruijh.github.io/MapYourCitry/) · [32 张配图新旧对照](https://ruijh.github.io/MapYourCitry/compare.html) · [图片与资料说明](https://ruijh.github.io/MapYourCitry/credits.html)
+[打开互动地图](https://ruijh.github.io/MapYourCitry/) · [图片与资料说明](https://ruijh.github.io/MapYourCitry/credits.html)
 
 在一张地图上找景点、看风景、安排游线。50 座城市按 [2026 年 10 月 20 日 CPPPS 中国城市宜居指数](https://www.cppps.com/indices/livable.html) 的当期顺序排列，共有 150 幅地图和 1,236 处景点。排名仅代表该期参评城市。
 
@@ -30,7 +30,7 @@ python -m http.server 8000 --bind 127.0.0.1
 | `cities/NN.html`、`data/NN.js` | 对应城市页面和地图、坐标、景点及游线数据，NN 为两位排名 |
 | `src/guide.*` | 地图交互与景点面板，济南和西安分别沿用 `jinan.*`、`xian.*` |
 | `assets/` | 底图、景点配图、目录封面和重绘前的预览 |
-| `compare.html`、`credits.html` | 25 城 32 张 AI 配图对照及图片来源 |
+| `credits.html` | 图片来源、署名与许可 |
 
 欢迎提交景点纠错、位置修正和开放许可照片。在 Issue 或 Pull Request 中写明城市、景点编号、修改依据及来源。替换图片时请同步更新景点数据和 `credits.html` 中的作者、原图及许可信息。修改名称时也请更新首页搜索索引。提交前运行以下离线检查，验证本地链接、资源路径、景点编号及坐标。
 
