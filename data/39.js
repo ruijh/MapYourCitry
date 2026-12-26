@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 15.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "郑州黄河文化公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/A01.webp",
+      "imageAlt": "郑州 · 郑州黄河文化公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7524252-zhengzhouhuanghewenhua"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7524252-zhengzhouhuanghewenhua"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -113,21 +109,17 @@ window.cityGuide = {
           "约 20.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国绿化博览园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/A02.webp",
+      "imageAlt": "郑州 · 中国绿化博览园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3762955-zhongguolu:huabolanyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3762955-zhongguolu:huabolanyuan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -159,21 +151,17 @@ window.cityGuide = {
           "约 12.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "郑州植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/A03.webp",
+      "imageAlt": "郑州 · 郑州植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7645726-zhengzhouzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7645726-zhengzhouzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -207,21 +195,17 @@ window.cityGuide = {
           "约 9.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄河博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/A04.webp",
+      "imageAlt": "郑州 · 黄河博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7527033-huanghebowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7527033-huanghebowuguan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -335,21 +319,17 @@ window.cityGuide = {
           "约 14.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄河碑林位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/A07.webp",
+      "imageAlt": "郑州 · 黄河碑林，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi720667-huanghebeilin"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi720667-huanghebeilin"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -467,21 +447,17 @@ window.cityGuide = {
           "约 3.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "郑州市动物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/B02.webp",
+      "imageAlt": "郑州 · 郑州市动物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703786-zhengzhoushidongwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703786-zhengzhoushidongwuyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -513,21 +489,17 @@ window.cityGuide = {
           "约 5.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中原福塔位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/B03.webp",
+      "imageAlt": "郑州 · 中原福塔，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7468992-zhongyuanfuta"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7468992-zhongyuanfuta"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -559,21 +531,17 @@ window.cityGuide = {
           "约 2.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "瑞光创意工厂位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/39/B04.webp",
+      "imageAlt": "郑州 · 瑞光创意工厂，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi23351979-ruiguangchuangyigongchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi23351979-ruiguangchuangyigongchang"
-      }
+      ]
     },
     {
       "id": "B05",

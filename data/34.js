@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 13.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "灵山胜境位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/A02.webp",
+      "imageAlt": "无锡 · 灵山胜境，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710374-lingshanshengjing"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710374-lingshanshengjing"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 16.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "拈花湾位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/A04.webp",
+      "imageAlt": "无锡 · 拈花湾，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi9192748-nianhuawan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi9192748-nianhuawan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -343,21 +335,17 @@ window.cityGuide = {
           "约 4.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "水浒城位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/A07.webp",
+      "imageAlt": "无锡 · 水浒城，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711477-shuihucheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711477-shuihucheng"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -389,21 +377,17 @@ window.cityGuide = {
           "约 5.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "太湖仙岛位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/A08.webp",
+      "imageAlt": "无锡 · 太湖仙岛，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7527277-taihuxiandao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7527277-taihuxiandao"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -484,21 +468,17 @@ window.cityGuide = {
           "约 3.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "梅园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/B02.webp",
+      "imageAlt": "无锡 · 梅园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703462-meiyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703462-meiyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -667,21 +647,17 @@ window.cityGuide = {
           "约 540 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国泥人博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/B06.webp",
+      "imageAlt": "无锡 · 中国泥人博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3739792-zhongguonirenbowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3739792-zhongguonirenbowuguan"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -712,21 +688,17 @@ window.cityGuide = {
           "约 2.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "惠山国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/B07.webp",
+      "imageAlt": "无锡 · 惠山国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703668-huishanguojiasenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703668-huishanguojiasenlingong"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -794,21 +766,17 @@ window.cityGuide = {
           "约 540 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "锡惠名胜区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/C01.webp",
+      "imageAlt": "无锡 · 锡惠名胜区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704652-xihuimingshengqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704652-xihuimingshengqu"
-      }
+      ]
     },
     {
       "id": "C02",
@@ -1022,21 +990,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "薛家花园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/34/C06.webp",
+      "imageAlt": "无锡 · 薛家花园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709884-xuejiahuayuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709884-xuejiahuayuan"
-      }
+      ]
     },
     {
       "id": "C07",

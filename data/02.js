@@ -159,21 +159,17 @@ window.cityGuide = {
           "约 9.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "花溪公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/A03.webp",
+      "imageAlt": "贵阳 · 花溪公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702155-huaxigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702155-huaxigongyuan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 27.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "红枫湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/A04.webp",
+      "imageAlt": "贵阳 · 红枫湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715409-hongfenghu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715409-hongfenghu"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -288,21 +280,17 @@ window.cityGuide = {
           "约 7.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "观山湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/A06.webp",
+      "imageAlt": "贵阳 · 观山湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587868-guanshanhugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587868-guanshanhugongyuan"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -379,21 +367,17 @@ window.cityGuide = {
           "约 9.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "花溪夜郎谷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/A08.webp",
+      "imageAlt": "贵阳 · 花溪夜郎谷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706845-huaxiyelanggu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706845-huaxiyelanggu"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -517,21 +501,17 @@ window.cityGuide = {
           "约 4.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "贵阳森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/B03.webp",
+      "imageAlt": "贵阳 · 贵阳森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713939-guiyangsenlingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713939-guiyangsenlingongyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -563,21 +543,17 @@ window.cityGuide = {
           "约 5.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "小车河城市湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/B04.webp",
+      "imageAlt": "贵阳 · 小车河城市湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi8686369-xiaochehechengshishidi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi8686369-xiaochehechengshishidi"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -609,21 +585,17 @@ window.cityGuide = {
           "约 8.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "情人谷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/B05.webp",
+      "imageAlt": "贵阳 · 情人谷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi9133629-qingrengu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi9133629-qingrengu"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -700,21 +672,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "河滨公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/02/C02.webp",
+      "imageAlt": "贵阳 · 河滨公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705946-hebingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705946-hebingongyuan"
-      }
+      ]
     },
     {
       "id": "C03",

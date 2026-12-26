@@ -161,21 +161,17 @@ window.cityGuide = {
           "约 1.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海埂公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/A03.webp",
+      "imageAlt": "昆明 · 海埂公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740291-haigenggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740291-haigenggongyuan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -344,21 +340,17 @@ window.cityGuide = {
           "约 1.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海埂大坝位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/A07.webp",
+      "imageAlt": "昆明 · 海埂大坝，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi8686361-haigengdaba"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi8686361-haigengdaba"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -392,21 +384,17 @@ window.cityGuide = {
           "约 7.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "昆明植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/A08.webp",
+      "imageAlt": "昆明 · 昆明植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713680-kunmingzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713680-kunmingzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -528,21 +516,17 @@ window.cityGuide = {
           "约 5.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "金殿公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/B03.webp",
+      "imageAlt": "昆明 · 金殿公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712773-jindiangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712773-jindiangongyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -795,21 +779,17 @@ window.cityGuide = {
           "约 690 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "翠湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/C01.webp",
+      "imageAlt": "昆明 · 翠湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712356-cuihugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712356-cuihugongyuan"
-      }
+      ]
     },
     {
       "id": "C02",
@@ -841,21 +821,17 @@ window.cityGuide = {
           "约 720 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "云南大学位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/C02.webp",
+      "imageAlt": "昆明 · 云南大学，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi4071055-yunnandaxue"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi4071055-yunnandaxue"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -887,21 +863,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南屏步行街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/C03.webp",
+      "imageAlt": "昆明 · 南屏步行街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712560-nanpingbuxingjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712560-nanpingbuxingjie"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -1068,21 +1040,17 @@ window.cityGuide = {
           "约 690 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "文化巷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/C07.webp",
+      "imageAlt": "昆明 · 文化巷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740290-wenhuaxiang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740290-wenhuaxiang"
-      }
+      ]
     },
     {
       "id": "C08",
@@ -1114,21 +1082,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "钱王街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/01/C08.webp",
+      "imageAlt": "昆明 · 钱王街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740293-qianwangjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740293-qianwangjie"
-      }
+      ]
     }
   ],
   "areas": [

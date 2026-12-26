@@ -292,21 +292,17 @@ window.cityGuide = {
           "约 24.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "塘栖古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/20/A06.webp",
+      "imageAlt": "杭州 · 塘栖古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7468778-tangqiguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7468778-tangqiguzhen"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -695,21 +691,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "曲院风荷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/20/B07.webp",
+      "imageAlt": "杭州 · 曲院风荷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi718525-quyuanfenghe"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi718525-quyuanfenghe"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -917,21 +909,17 @@ window.cityGuide = {
           "约 670 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "苏堤位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/20/C04.webp",
+      "imageAlt": "杭州 · 苏堤，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi719604-sudi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi719604-sudi"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -1000,21 +988,17 @@ window.cityGuide = {
           "约 700 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "花港观鱼位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/20/C06.webp",
+      "imageAlt": "杭州 · 花港观鱼，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi718192-huagangguanyu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi718192-huagangguanyu"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1093,21 +1077,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "柳浪闻莺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/20/C08.webp",
+      "imageAlt": "杭州 · 柳浪闻莺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi721164-liulangwenying"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi721164-liulangwenying"
-      }
+      ]
     }
   ],
   "areas": [

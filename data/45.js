@@ -159,21 +159,17 @@ window.cityGuide = {
           "约 27.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "宁夏水洞沟旅游区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/A03.webp",
+      "imageAlt": "银川 · 宁夏水洞沟旅游区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713848-ningxiashuidonggoulu:"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713848-ningxiashuidonggoulu:"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 26.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄沙古渡位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/A04.webp",
+      "imageAlt": "银川 · 黄沙古渡，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712972-huangshaguduyuansheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712972-huangshaguduyuansheng"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -251,21 +243,17 @@ window.cityGuide = {
           "约 32.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "贺兰山国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/A05.webp",
+      "imageAlt": "银川 · 贺兰山国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704898-helanshanguojiasenlin"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704898-helanshanguojiasenlin"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -297,21 +285,17 @@ window.cityGuide = {
           "约 11.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "鸣翠湖国家湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/A06.webp",
+      "imageAlt": "银川 · 鸣翠湖国家湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706396-yinchuanmingcuihuguojia"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706396-yinchuanmingcuihuguojia"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -382,21 +366,17 @@ window.cityGuide = {
           "约 7.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "阅海公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/A08.webp",
+      "imageAlt": "银川 · 阅海公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740456-yuehaigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740456-yuehaigongyuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -477,21 +457,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/B02.webp",
+      "imageAlt": "银川 · 中山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708746-zhongshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708746-zhongshangongyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -604,21 +580,17 @@ window.cityGuide = {
           "约 670 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "宁夏图书馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/B05.webp",
+      "imageAlt": "银川 · 宁夏图书馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3765350-ningxiatushuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3765350-ningxiatushuguan"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -686,21 +658,17 @@ window.cityGuide = {
           "约 8.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "银川植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/B07.webp",
+      "imageAlt": "银川 · 银川植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706996-yinchuanzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706996-yinchuanzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -949,21 +917,17 @@ window.cityGuide = {
           "约 610 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "宁园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/45/C05.webp",
+      "imageAlt": "银川 · 宁园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708851-ningyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708851-ningyuan"
-      }
+      ]
     },
     {
       "id": "C06",

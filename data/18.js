@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "嘉庚公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/A02.webp",
+      "imageAlt": "厦门 · 嘉庚公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709283-jiagenggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709283-jiagenggongyuan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 9.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "五缘湾湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/A04.webp",
+      "imageAlt": "厦门 · 五缘湾湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7560094-wuyuanwanshidigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7560094-wuyuanwanshidigongyuan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -296,21 +288,17 @@ window.cityGuide = {
           "约 24.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "大嶝岛位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/A06.webp",
+      "imageAlt": "厦门 · 大嶝岛，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712176-dadengdao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712176-dadengdao"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -344,21 +332,17 @@ window.cityGuide = {
           "约 820 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "龙舟池位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/A07.webp",
+      "imageAlt": "厦门 · 龙舟池，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711541-longzhouchi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711541-longzhouchi"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -427,21 +411,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "曾厝垵位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/B01.webp",
+      "imageAlt": "厦门 · 曾厝垵，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5475476-cengcuoan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5475476-cengcuoan"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -518,21 +498,17 @@ window.cityGuide = {
           "约 3.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "厦门科技馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/B03.webp",
+      "imageAlt": "厦门 · 厦门科技馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi8454966-xiamenkejiguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi8454966-xiamenkejiguan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -564,21 +540,17 @@ window.cityGuide = {
           "约 2.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "白鹭洲公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/B04.webp",
+      "imageAlt": "厦门 · 白鹭洲公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709114-bailuzhougongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709114-bailuzhougongyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -657,21 +629,17 @@ window.cityGuide = {
           "约 2.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海湾公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/B06.webp",
+      "imageAlt": "厦门 · 海湾公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7476165-haiwangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7476165-haiwangongyuan"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -703,21 +671,17 @@ window.cityGuide = {
           "约 6.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "椰风寨位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/B07.webp",
+      "imageAlt": "厦门 · 椰风寨，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3234233-yefengzhai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3234233-yefengzhai"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -1013,21 +977,17 @@ window.cityGuide = {
           "约 2.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "厦门园林植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/C06.webp",
+      "imageAlt": "厦门 · 厦门园林植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708112-xiamenyuanlinzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708112-xiamenyuanlinzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1061,21 +1021,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "白城沙滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/C07.webp",
+      "imageAlt": "厦门 · 白城沙滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5851545-baichengshatan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5851545-baichengshatan"
-      }
+      ]
     },
     {
       "id": "C08",
@@ -1107,21 +1063,17 @@ window.cityGuide = {
           "约 1.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "沙坡尾避风坞位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/18/C08.webp",
+      "imageAlt": "厦门 · 沙坡尾避风坞，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7560095-shapoweibifengwu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7560095-shapoweibifengwu"
-      }
+      ]
     }
   ],
   "areas": [

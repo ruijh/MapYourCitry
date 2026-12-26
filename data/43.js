@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 10.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "昭君博物院位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/43/A01.webp",
+      "imageAlt": "呼和浩特 · 昭君博物院，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10010958-zhaojunbowuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10010958-zhaojunbowuyuan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -189,21 +185,17 @@ window.cityGuide = {
           "约 6.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南湖湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/43/A04.webp",
+      "imageAlt": "呼和浩特 · 南湖湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3727690-nanhushidigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3727690-nanhushidigongyuan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -436,21 +428,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "清公主府位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/43/B02.webp",
+      "imageAlt": "呼和浩特 · 清公主府，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705416-qinggongzhufu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705416-qinggongzhufu"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -802,21 +790,17 @@ window.cityGuide = {
           "约 940 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "五塔寺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/43/C03.webp",
+      "imageAlt": "呼和浩特 · 五塔寺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711485-wutasi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711485-wutasi"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -850,21 +834,17 @@ window.cityGuide = {
           "约 650 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "塞上老街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/43/C04.webp",
+      "imageAlt": "呼和浩特 · 塞上老街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5219796-saishanglaojie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5219796-saishanglaojie"
-      }
+      ]
     },
     {
       "id": "C05",

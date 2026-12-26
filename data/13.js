@@ -116,21 +116,17 @@ window.cityGuide = {
           "约 24.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "长屿硐天位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/A02.webp",
+      "imageAlt": "台州 · 长屿硐天，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710133-zhangyudongtian"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710133-zhangyudongtian"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -162,21 +158,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "紫阳街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/A03.webp",
+      "imageAlt": "台州 · 紫阳街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5156896-ziyangjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5156896-ziyangjie"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -210,21 +202,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/A04.webp",
+      "imageAlt": "台州 · 东湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714471-donghu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714471-donghu"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -340,21 +328,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "龙兴寺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/A07.webp",
+      "imageAlt": "台州 · 龙兴寺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711293-longxingsi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711293-longxingsi"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -386,21 +370,17 @@ window.cityGuide = {
           "约 22.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "松岩山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/A08.webp",
+      "imageAlt": "台州 · 松岩山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712970-songyanshan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712970-songyanshan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -656,21 +636,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/13/C01.webp",
+      "imageAlt": "台州 · 东山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715922-taizhoudongshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715922-taizhoudongshangongyuan"
-      }
+      ]
     },
     {
       "id": "C02",

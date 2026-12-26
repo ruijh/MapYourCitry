@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 11.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海口火山群地质公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A01.webp",
+      "imageAlt": "海口 · 海口火山群地质公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710011-leiqionghaikouhuoshan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710011-leiqionghaikouhuoshan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -113,21 +109,17 @@ window.cityGuide = {
           "约 10.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "观澜湖电影公社位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A02.webp",
+      "imageAlt": "海口 · 观澜湖电影公社，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7469832-guanlanhuhuayifengxiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7469832-guanlanhuhuayifengxiao"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -161,21 +153,17 @@ window.cityGuide = {
           "约 6.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "假日海滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A03.webp",
+      "imageAlt": "海口 · 假日海滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710309-jiarihaitan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710309-jiarihaitan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -207,21 +195,17 @@ window.cityGuide = {
           "约 26.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海南热带野生动植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A04.webp",
+      "imageAlt": "海口 · 海南热带野生动植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713810-hainanredaiyeshengdong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713810-hainanredaiyeshengdong"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -255,21 +239,17 @@ window.cityGuide = {
           "约 22.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东寨港红树林位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A05.webp",
+      "imageAlt": "海口 · 东寨港红树林，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715998-dongzhaiganghongshulin"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715998-dongzhaiganghongshulin"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -301,21 +281,17 @@ window.cityGuide = {
           "约 6.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西海岸带状公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A06.webp",
+      "imageAlt": "海口 · 西海岸带状公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7469803-xihaiandaizhuanggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7469803-xihaiandaizhuanggongyuan"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -347,21 +323,17 @@ window.cityGuide = {
           "约 12.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "桂林洋海滨位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/A07.webp",
+      "imageAlt": "海口 · 桂林洋海滨，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740427-guilinyanghaibinlu:you"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740427-guilinyanghaibinlu:you"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -612,21 +584,17 @@ window.cityGuide = {
           "约 4.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西秀海滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/B05.webp",
+      "imageAlt": "海口 · 西秀海滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740425-xixiuhaitan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740425-xixiuhaitan"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -658,21 +626,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "琼台书院位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/B06.webp",
+      "imageAlt": "海口 · 琼台书院，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702820-qiongtaishuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702820-qiongtaishuyuan"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -878,21 +842,17 @@ window.cityGuide = {
           "约 400 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "海口钟楼位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/C03.webp",
+      "imageAlt": "海口 · 海口钟楼，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740979-haikouzhonglou"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740979-haikouzhonglou"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -1054,21 +1014,17 @@ window.cityGuide = {
           "约 570 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "西天庙位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/08/C07.webp",
+      "imageAlt": "海口 · 西天庙，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703551-xitianmiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703551-xitianmiao"
-      }
+      ]
     },
     {
       "id": "C08",

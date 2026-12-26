@@ -353,21 +353,17 @@ window.cityGuide = {
           "约 23.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "桃花故里景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/10/A08.webp",
+      "imageAlt": "成都 · 桃花故里景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7476942-taohuaguli"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7476942-taohuaguli"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -484,21 +480,17 @@ window.cityGuide = {
           "约 4.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东郊记忆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/10/B03.webp",
+      "imageAlt": "成都 · 东郊记忆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7523899-dongjiaojiyi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7523899-dongjiaojiyi"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -530,21 +522,17 @@ window.cityGuide = {
           "约 3.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "九眼桥位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/10/B04.webp",
+      "imageAlt": "成都 · 九眼桥，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7568544-jiuyanqiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7568544-jiuyanqiao"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -578,21 +566,17 @@ window.cityGuide = {
           "约 4.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "望江楼公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/10/B05.webp",
+      "imageAlt": "成都 · 望江楼公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704132-wangjianglougongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704132-wangjianglougongyuan"
-      }
+      ]
     },
     {
       "id": "B06",

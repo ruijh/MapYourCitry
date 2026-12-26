@@ -159,21 +159,17 @@ window.cityGuide = {
           "约 26.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "上海辰山植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/38/A03.webp",
+      "imageAlt": "上海 · 上海辰山植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5475534-shanghaichenshanzhiwu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5475534-shanghaichenshanzhiwu"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -342,21 +338,17 @@ window.cityGuide = {
           "约 12.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南翔古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/38/A07.webp",
+      "imageAlt": "上海 · 南翔古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704127-nanxiangguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704127-nanxiangguzhen"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -789,21 +781,17 @@ window.cityGuide = {
           "约 900 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "外滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/38/C01.webp",
+      "imageAlt": "上海 · 外滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712404-waitan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712404-waitan"
-      }
+      ]
     },
     {
       "id": "C02",

@@ -109,21 +109,17 @@ window.cityGuide = {
           "约 3.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南通园艺博览园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/23/A02.webp",
+      "imageAlt": "南通 · 南通园艺博览园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3725044-nantongyuanyibolanyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3725044-nantongyuanyibolanyuan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -246,21 +242,17 @@ window.cityGuide = {
           "约 3.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南通大学位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/23/B02.webp",
+      "imageAlt": "南通 · 南通大学，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi9533244-nantongdaxue"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi9533244-nantongdaxue"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -530,21 +522,17 @@ window.cityGuide = {
           "约 500 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国沈寿艺术馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/23/C03.webp",
+      "imageAlt": "南通 · 中国沈寿艺术馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi719560-shenshouyishuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi719560-shenshouyishuguan"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -576,21 +564,17 @@ window.cityGuide = {
           "约 710 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "南通市个簃艺术馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/23/C04.webp",
+      "imageAlt": "南通 · 南通市个簃艺术馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi722398-nantongshigeyiyishuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi722398-nantongshigeyiyishuguan"
-      }
+      ]
     },
     {
       "id": "C05",

@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 8.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "五店市传统街区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/A02.webp",
+      "imageAlt": "泉州 · 五店市传统街区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7588340-wudianshichuantongjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7588340-wudianshichuantongjie"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -160,21 +156,17 @@ window.cityGuide = {
           "约 20.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "仙公山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/A03.webp",
+      "imageAlt": "泉州 · 仙公山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715781-xiangongshan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715781-xiangongshan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -206,21 +198,17 @@ window.cityGuide = {
           "约 16.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "蔡氏古民居位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/A04.webp",
+      "imageAlt": "泉州 · 蔡氏古民居，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587670-caishiguminju"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587670-caishiguminju"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -326,21 +314,17 @@ window.cityGuide = {
           "约 20.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "郑成功陵墓位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/A07.webp",
+      "imageAlt": "泉州 · 郑成功陵墓，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706237-zhengchenggonglingmu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706237-zhengchenggonglingmu"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -548,21 +532,17 @@ window.cityGuide = {
           "约 1.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/B04.webp",
+      "imageAlt": "泉州 · 西湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7646451-xihugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7646451-xihugongyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -641,21 +621,17 @@ window.cityGuide = {
           "约 7.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "蟳埔村位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/B06.webp",
+      "imageAlt": "泉州 · 蟳埔村，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi8439686-xunpucun"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi8439686-xunpucun"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -916,21 +892,17 @@ window.cityGuide = {
           "约 770 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "关岳庙位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/C04.webp",
+      "imageAlt": "泉州 · 关岳庙，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7588758-guanyuemiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7588758-guanyuemiao"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -1044,21 +1016,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/09/C07.webp",
+      "imageAlt": "泉州 · 东湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704859-donghugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704859-donghugongyuan"
-      }
+      ]
     },
     {
       "id": "C08",

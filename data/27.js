@@ -159,21 +159,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西栅位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/A03.webp",
+      "imageAlt": "嘉兴 · 西栅，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5261044-xizha"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5261044-xizha"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东栅位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/A04.webp",
+      "imageAlt": "嘉兴 · 东栅，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740898-dongzha"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740898-dongzha"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -251,21 +243,17 @@ window.cityGuide = {
           "约 1.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "茅盾故居位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/A05.webp",
+      "imageAlt": "嘉兴 · 茅盾故居，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi720008-maodunguju"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi720008-maodunguju"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -297,21 +285,17 @@ window.cityGuide = {
           "约 12.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "梅花洲位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/A06.webp",
+      "imageAlt": "嘉兴 · 梅花洲，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7116281-meihuazhou"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7116281-meihuazhou"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -388,21 +372,17 @@ window.cityGuide = {
           "约 25.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东湖景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/A08.webp",
+      "imageAlt": "嘉兴 · 东湖景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705236-donghujingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705236-donghujingqu"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -706,21 +686,17 @@ window.cityGuide = {
           "约 980 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "范蠡湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/27/C03.webp",
+      "imageAlt": "嘉兴 · 范蠡湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711227-fanlihugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711227-fanlihugongyuan"
-      }
+      ]
     },
     {
       "id": "C04",

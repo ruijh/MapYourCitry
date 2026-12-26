@@ -112,21 +112,17 @@ window.cityGuide = {
           "约 19.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "伏尔加庄园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/A02.webp",
+      "imageAlt": "哈尔滨 · 伏尔加庄园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703306-fuerjiazhuangyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703306-fuerjiazhuangyuan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -675,21 +671,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "宾州铁路桥位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/B08.webp",
+      "imageAlt": "哈尔滨 · 宾州铁路桥，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7524013-binzhoutieluqiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7524013-binzhoutieluqiao"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -807,21 +799,17 @@ window.cityGuide = {
           "约 1.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "松花江位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/C03.webp",
+      "imageAlt": "哈尔滨 · 松花江，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705640-songhuajiang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705640-songhuajiang"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -855,21 +843,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "老道外位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/C04.webp",
+      "imageAlt": "哈尔滨 · 老道外，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5851756-laodaowai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5851756-laodaowai"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -949,21 +933,17 @@ window.cityGuide = {
           "约 820 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "斯大林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/C06.webp",
+      "imageAlt": "哈尔滨 · 斯大林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705411-sidalingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705411-sidalingongyuan"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -995,21 +975,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中华巴洛克风情街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/31/C07.webp",
+      "imageAlt": "哈尔滨 · 中华巴洛克风情街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587967-zhonghuabaluokefengqing"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587967-zhonghuabaluokefengqing"
-      }
+      ]
     },
     {
       "id": "C08",

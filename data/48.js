@@ -69,21 +69,17 @@ window.cityGuide = {
           "约 5.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "乌鲁木齐植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/48/A01.webp",
+      "imageAlt": "乌鲁木齐 · 乌鲁木齐植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709452-wulumuqizhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709452-wulumuqizhiwuyuan"
-      }
+      ]
     },
     {
       "id": "A02",

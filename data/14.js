@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 7.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "徽园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/A01.webp",
+      "imageAlt": "合肥 · 徽园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712167-huiyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712167-huiyuan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -432,21 +428,17 @@ window.cityGuide = {
           "约 6.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "合肥植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/B01.webp",
+      "imageAlt": "合肥 · 合肥植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708390-hefeizhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708390-hefeizhiwuyuan"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -478,21 +470,17 @@ window.cityGuide = {
           "约 3.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国科学技术大学位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/B02.webp",
+      "imageAlt": "合肥 · 中国科学技术大学，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713237-zhongguokexuejishudaxue"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713237-zhongguokexuejishudaxue"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -524,21 +512,17 @@ window.cityGuide = {
           "约 3.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "合肥科技馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/B03.webp",
+      "imageAlt": "合肥 · 合肥科技馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705655-hefeikejiguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705655-hefeikejiguan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -606,21 +590,17 @@ window.cityGuide = {
           "约 2.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中隐于市位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/B05.webp",
+      "imageAlt": "合肥 · 中隐于市，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587993-zhongyinyushi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587993-zhongyinyushi"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -872,21 +852,17 @@ window.cityGuide = {
           "约 1000 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "清风阁位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/C05.webp",
+      "imageAlt": "合肥 · 清风阁，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711385-qingfengge"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711385-qingfengge"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -963,21 +939,17 @@ window.cityGuide = {
           "约 1.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "杏花公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/C07.webp",
+      "imageAlt": "合肥 · 杏花公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7646177-xinghuagongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7646177-xinghuagongyuan"
-      }
+      ]
     },
     {
       "id": "C08",
@@ -1008,21 +980,17 @@ window.cityGuide = {
           "约 1.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "淮河路步行街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/14/C08.webp",
+      "imageAlt": "合肥 · 淮河路步行街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5183379-huaihelubuxingjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5183379-huaihelubuxingjie"
-      }
+      ]
     }
   ],
   "areas": [

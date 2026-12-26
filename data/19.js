@@ -873,21 +873,17 @@ window.cityGuide = {
           "约 480 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国科举博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/19/C03.webp",
+      "imageAlt": "南京 · 中国科举博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi720665-zhongguokejubowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi720665-zhongguokejubowuguan"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -919,21 +915,17 @@ window.cityGuide = {
           "约 790 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "老门东历史街区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/19/C04.webp",
+      "imageAlt": "南京 · 老门东历史街区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7524319-laomendonglishijiequ"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7524319-laomendonglishijiequ"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -965,21 +957,17 @@ window.cityGuide = {
           "约 970 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "中华门瓮城位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/19/C05.webp",
+      "imageAlt": "南京 · 中华门瓮城，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713065-zhonghuamenwengcheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713065-zhonghuamenwengcheng"
-      }
+      ]
     },
     {
       "id": "C06",

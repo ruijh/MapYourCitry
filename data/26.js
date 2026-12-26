@@ -159,21 +159,17 @@ window.cityGuide = {
           "约 12.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "仙岩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/A03.webp",
+      "imageAlt": "温州 · 仙岩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi716110-xianyan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi716110-xianyan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -289,21 +285,17 @@ window.cityGuide = {
           "约 23.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "泽雅风景名胜区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/A06.webp",
+      "imageAlt": "温州 · 泽雅风景名胜区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706475-zeyafengjingmingsheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706475-zeyafengjingmingsheng"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -409,21 +401,17 @@ window.cityGuide = {
           "约 2.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "温州动物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/B01.webp",
+      "imageAlt": "温州 · 温州动物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705759-wenzhoudongwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705759-wenzhoudongwuyuan"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -457,21 +445,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "马鞍池公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/B02.webp",
+      "imageAlt": "温州 · 马鞍池公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711338-maanchigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711338-maanchigongyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -540,21 +524,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "景山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/B04.webp",
+      "imageAlt": "温州 · 景山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706035-jingshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706035-jingshangongyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -623,21 +603,17 @@ window.cityGuide = {
           "约 2.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "罗浮双塔位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/B06.webp",
+      "imageAlt": "温州 · 罗浮双塔，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713637-luofushuangta"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713637-luofushuangta"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -670,21 +646,17 @@ window.cityGuide = {
           "约 6.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "瓯江位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/B07.webp",
+      "imageAlt": "温州 · 瓯江，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740480-oujiang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740480-oujiang"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -805,21 +777,17 @@ window.cityGuide = {
           "约 1.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/C03.webp",
+      "imageAlt": "温州 · 中山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709848-zhongshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709848-zhongshangongyuan"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -851,21 +819,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "九山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/26/C04.webp",
+      "imageAlt": "温州 · 九山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707700-jiushangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707700-jiushangongyuan"
-      }
+      ]
     },
     {
       "id": "C05",

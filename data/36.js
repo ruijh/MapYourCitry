@@ -186,21 +186,17 @@ window.cityGuide = {
           "约 980 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "篦箕巷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/36/B01.webp",
+      "imageAlt": "常州 · 篦箕巷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740461-bijixiang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740461-bijixiang"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -277,21 +273,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "荆川公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/36/B03.webp",
+      "imageAlt": "常州 · 荆川公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi716264-jingchuangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi716264-jingchuangongyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -325,21 +317,17 @@ window.cityGuide = {
           "约 1.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "常州梳篦博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/36/B04.webp",
+      "imageAlt": "常州 · 常州梳篦博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711760-shubibowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711760-shubibowuguan"
-      }
+      ]
     },
     {
       "id": "B05",

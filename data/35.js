@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 11.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "粤晖园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/35/A01.webp",
+      "imageAlt": "东莞 · 粤晖园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713941-yuehuiyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713941-yuehuiyuan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 15.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南社明清古村落位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/35/A04.webp",
+      "imageAlt": "东莞 · 南社明清古村落，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702361-nanshemingqinggucunluo"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702361-nanshemingqinggucunluo"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -251,21 +243,17 @@ window.cityGuide = {
           "约 9.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "水濂山森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/35/A05.webp",
+      "imageAlt": "东莞 · 水濂山森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706040-shuilianshansenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706040-shuilianshansenlingong"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -297,21 +285,17 @@ window.cityGuide = {
           "约 17.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "威远炮台位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/35/A06.webp",
+      "imageAlt": "东莞 · 威远炮台，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714571-weiyuanpaotai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714571-weiyuanpaotai"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -380,21 +364,17 @@ window.cityGuide = {
           "约 17.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海战博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/35/A08.webp",
+      "imageAlt": "东莞 · 海战博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709543-haizhanbowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709543-haizhanbowuguan"
-      }
+      ]
     },
     {
       "id": "B01",

@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 4.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "太原动物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/A02.webp",
+      "imageAlt": "太原 · 太原动物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710679-taiyuandongwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710679-taiyuandongwuyuan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 16.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "青龙古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/A04.webp",
+      "imageAlt": "太原 · 青龙古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704243-qinglongguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704243-qinglongguzhen"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -298,21 +290,17 @@ window.cityGuide = {
           "约 13.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "崛围山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/A06.webp",
+      "imageAlt": "太原 · 崛围山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740634-jueweishanjingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740634-jueweishanjingqu"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -344,21 +332,17 @@ window.cityGuide = {
           "约 9.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "晋阳湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/A07.webp",
+      "imageAlt": "太原 · 晋阳湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711102-jinyanghu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711102-jinyanghu"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -390,21 +374,17 @@ window.cityGuide = {
           "约 5.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "太山龙泉寺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/A08.webp",
+      "imageAlt": "太原 · 太山龙泉寺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703846-taishanlongquansi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703846-taishanlongquansi"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -530,21 +510,17 @@ window.cityGuide = {
           "约 2.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东湖醋园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/B03.webp",
+      "imageAlt": "太原 · 东湖醋园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715602-donghucuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715602-donghucuyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -621,21 +597,17 @@ window.cityGuide = {
           "约 1.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "龙潭公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/B05.webp",
+      "imageAlt": "太原 · 龙潭公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi3731362-longtangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi3731362-longtangongyuan"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -667,21 +639,17 @@ window.cityGuide = {
           "约 1.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "碑林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/B06.webp",
+      "imageAlt": "太原 · 碑林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704855-beilingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704855-beilingongyuan"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -757,21 +725,17 @@ window.cityGuide = {
           "约 2.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "拱极门位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/42/B08.webp",
+      "imageAlt": "太原 · 拱极门，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7647845-gongjimen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7647845-gongjimen"
-      }
+      ]
     },
     {
       "id": "C01",

@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 18.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "石燕湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/A01.webp",
+      "imageAlt": "长沙 · 石燕湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715556-shiyanhu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715556-shiyanhu"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -203,21 +199,17 @@ window.cityGuide = {
           "约 31.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "靖港古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/A04.webp",
+      "imageAlt": "长沙 · 靖港古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5475558-jinggangguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5475558-jinggangguzhen"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -296,21 +288,17 @@ window.cityGuide = {
           "约 11.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "月亮岛位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/A06.webp",
+      "imageAlt": "长沙 · 月亮岛，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702267-yueliangdao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702267-yueliangdao"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -519,21 +507,17 @@ window.cityGuide = {
           "约 2.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "马王堆汉墓遗址位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/B03.webp",
+      "imageAlt": "长沙 · 马王堆汉墓遗址，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702021-mawangduihanmuyizhi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702021-mawangduihanmuyizhi"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -655,21 +639,17 @@ window.cityGuide = {
           "约 1.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中国湘绣博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/B06.webp",
+      "imageAlt": "长沙 · 中国湘绣博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7525720-zhongguoxiangxiubowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7525720-zhongguoxiangxiubowuguan"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -701,21 +681,17 @@ window.cityGuide = {
           "约 4.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南郊公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/B07.webp",
+      "imageAlt": "长沙 · 南郊公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710746-nanjiaogongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710746-nanjiaogongyuan"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -923,21 +899,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "太平老街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/C04.webp",
+      "imageAlt": "长沙 · 太平老街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707515-taipinglaojie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707515-taipinglaojie"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -1016,21 +988,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "天心阁位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/C06.webp",
+      "imageAlt": "长沙 · 天心阁，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712922-tianxinge"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712922-tianxinge"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1062,21 +1030,17 @@ window.cityGuide = {
           "约 1.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄兴路步行街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/12/C07.webp",
+      "imageAlt": "长沙 · 黄兴路步行街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710734-huangxinglubuxingjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710734-huangxinglubuxingjie"
-      }
+      ]
     },
     {
       "id": "C08",

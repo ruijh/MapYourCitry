@@ -69,21 +69,17 @@ window.cityGuide = {
           "约 14.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "沈阳世博园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/A01.webp",
+      "imageAlt": "沈阳 · 沈阳世博园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709784-shenyangshiboyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709784-shenyangshiboyuan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -118,21 +114,17 @@ window.cityGuide = {
           "约 12.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "棋盘山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/A02.webp",
+      "imageAlt": "沈阳 · 棋盘山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713154-qipanshan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713154-qipanshan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -291,21 +283,17 @@ window.cityGuide = {
           "约 4.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "新乐遗址博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/A06.webp",
+      "imageAlt": "沈阳 · 新乐遗址博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi722608-xinleyizhibowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi722608-xinleyizhibowuguan"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -382,21 +370,17 @@ window.cityGuide = {
           "约 20.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "沈阳国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/A08.webp",
+      "imageAlt": "沈阳 · 沈阳国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi717078-shenyangguojiasenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi717078-shenyangguojiasenlingong"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -505,21 +489,17 @@ window.cityGuide = {
           "约 3.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "1905文化创意园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/B03.webp",
+      "imageAlt": "沈阳 · 1905文化创意园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7527042-1905wenhuachuangyiyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7527042-1905wenhuachuangyiyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -596,21 +576,17 @@ window.cityGuide = {
           "约 3.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "北塔碑林位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/B05.webp",
+      "imageAlt": "沈阳 · 北塔碑林，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740679-beitabeilin"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740679-beitabeilin"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -687,21 +663,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "沈阳市万柳塘公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/B07.webp",
+      "imageAlt": "沈阳 · 沈阳市万柳塘公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7642173-wanliutanggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7642173-wanliutanggongyuan"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -872,21 +844,17 @@ window.cityGuide = {
           "约 800 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "中街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/C03.webp",
+      "imageAlt": "沈阳 · 中街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10010116-zhongjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10010116-zhongjie"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -918,21 +886,17 @@ window.cityGuide = {
           "约 450 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "沈阳金融博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/C04.webp",
+      "imageAlt": "沈阳 · 沈阳金融博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740676-shenyangjinrongbowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740676-shenyangjinrongbowuguan"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -964,21 +928,17 @@ window.cityGuide = {
           "约 670 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "南关天主教堂位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/C05.webp",
+      "imageAlt": "沈阳 · 南关天主教堂，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740665-nanguantianzhujiaotang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740665-nanguantianzhujiaotang"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -1046,21 +1006,17 @@ window.cityGuide = {
           "约 590 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "清宁宫位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/24/C07.webp",
+      "imageAlt": "沈阳 · 清宁宫，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587883-qingninggong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587883-qingninggong"
-      }
+      ]
     }
   ],
   "areas": [

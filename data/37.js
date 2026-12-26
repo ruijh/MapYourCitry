@@ -313,21 +313,17 @@ window.cityGuide = {
           "约 3.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西沽公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/37/A07.webp",
+      "imageAlt": "天津 · 西沽公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706655-xigugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706655-xigugongyuan"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -359,21 +355,17 @@ window.cityGuide = {
           "约 26.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "小站练兵园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/37/A08.webp",
+      "imageAlt": "天津 · 小站练兵园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702833-xiaozhanlianbingyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702833-xiaozhanlianbingyuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -856,21 +848,17 @@ window.cityGuide = {
           "约 920 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "张学良故居位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/37/C03.webp",
+      "imageAlt": "天津 · 张学良故居，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706821-zhangxueliangguju"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706821-zhangxueliangguju"
-      }
+      ]
     },
     {
       "id": "C04",

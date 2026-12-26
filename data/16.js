@@ -207,21 +207,17 @@ window.cityGuide = {
           "约 3.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "汉口江滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/16/A04.webp",
+      "imageAlt": "武汉 · 汉口江滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi8676139-hankoujiangtan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi8676139-hankoujiangtan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -392,21 +388,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东湖梅园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/16/A08.webp",
+      "imageAlt": "武汉 · 东湖梅园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi718465-donghumeiyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi718465-donghumeiyuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -845,21 +837,17 @@ window.cityGuide = {
           "约 970 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "户部巷位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/16/C02.webp",
+      "imageAlt": "武汉 · 户部巷，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10011946-hubuxiang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10011946-hubuxiang"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -1028,21 +1016,17 @@ window.cityGuide = {
           "约 970 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "武昌起义纪念馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/16/C06.webp",
+      "imageAlt": "武汉 · 武昌起义纪念馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705112-xinhaigemingwuchangqi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705112-xinhaigemingwuchangqi"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1119,21 +1103,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "首义广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/16/C08.webp",
+      "imageAlt": "武汉 · 首义广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7482203-shouyiguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7482203-shouyiguangchang"
-      }
+      ]
     }
   ],
   "areas": [

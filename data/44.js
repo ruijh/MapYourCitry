@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 2.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "徐州汉文化景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/A01.webp",
+      "imageAlt": "徐州 · 徐州汉文化景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706508-xuzhouhanwenhuajingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706508-xuzhouhanwenhuajingqu"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -297,21 +293,17 @@ window.cityGuide = {
           "约 2.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "滨湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/B02.webp",
+      "imageAlt": "徐州 · 滨湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi722407-binhugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi722407-binhugongyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -380,21 +372,17 @@ window.cityGuide = {
           "约 1.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "彭城广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/B04.webp",
+      "imageAlt": "徐州 · 彭城广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704175-pengchengguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704175-pengchengguangchang"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -688,21 +676,17 @@ window.cityGuide = {
           "约 1.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "徐州汉画像石馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/C05.webp",
+      "imageAlt": "徐州 · 徐州汉画像石馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707040-xuzhouhanhuaxiangshiguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707040-xuzhouhanhuaxiangshiguan"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -736,21 +720,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "彭祖园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/C06.webp",
+      "imageAlt": "徐州 · 彭祖园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711730-pengzuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711730-pengzuyuan"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -782,21 +762,17 @@ window.cityGuide = {
           "约 620 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "徐州民俗博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/44/C07.webp",
+      "imageAlt": "徐州 · 徐州民俗博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706726-xuzhouminsubowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706726-xuzhouminsubowuguan"
-      }
+      ]
     },
     {
       "id": "C08",

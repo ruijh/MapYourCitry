@@ -161,21 +161,17 @@ window.cityGuide = {
           "约 5.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "宁波博物院位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/29/A03.webp",
+      "imageAlt": "宁波 · 宁波博物院，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7526491-ningbobowuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7526491-ningbobowuyuan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -207,21 +203,17 @@ window.cityGuide = {
           "约 16.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "九龙湖景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/29/A04.webp",
+      "imageAlt": "宁波 · 九龙湖景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi701792-jiulonghujingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi701792-jiulonghujingqu"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -327,21 +319,17 @@ window.cityGuide = {
           "约 11.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "慈城古县城位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/29/A07.webp",
+      "imageAlt": "宁波 · 慈城古县城，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715010-cichengguxiancheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715010-cichengguxiancheng"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -418,21 +406,17 @@ window.cityGuide = {
           "约 1.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南塘老街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/29/B01.webp",
+      "imageAlt": "宁波 · 南塘老街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10011930-nantanglaojie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10011930-nantanglaojie"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -464,21 +448,17 @@ window.cityGuide = {
           "约 7.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "梁祝景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/29/B02.webp",
+      "imageAlt": "宁波 · 梁祝景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709206-liangzhujingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709206-liangzhujingqu"
-      }
+      ]
     },
     {
       "id": "B03",

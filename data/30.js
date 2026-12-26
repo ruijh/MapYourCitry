@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 26.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南海湾森林生态园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/A02.webp",
+      "imageAlt": "佛山 · 南海湾森林生态园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi9202923-nanhaiwansenlinshengtai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi9202923-nanhaiwansenlinshengtai"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -256,21 +252,17 @@ window.cityGuide = {
           "约 3.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "千灯湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/B02.webp",
+      "imageAlt": "佛山 · 千灯湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5859058-qiandenghugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5859058-qiandenghugongyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -339,21 +331,17 @@ window.cityGuide = {
           "约 4.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "石湾公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/B04.webp",
+      "imageAlt": "佛山 · 石湾公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707117-shiwangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707117-shiwangongyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -385,21 +373,17 @@ window.cityGuide = {
           "约 7.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "佛山石湾位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/B05.webp",
+      "imageAlt": "佛山 · 佛山石湾，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7477068-foshanshiwan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7477068-foshanshiwan"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -478,21 +462,17 @@ window.cityGuide = {
           "约 200 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "佛山岭南天地位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/C02.webp",
+      "imageAlt": "佛山 · 佛山岭南天地，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5859051-lingnantiandi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5859051-lingnantiandi"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -571,21 +551,17 @@ window.cityGuide = {
           "约 180 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "佛山黄飞鸿纪念馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/C04.webp",
+      "imageAlt": "佛山 · 佛山黄飞鸿纪念馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5859055-huangfeihongjinianguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5859055-huangfeihongjinianguan"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -654,21 +630,17 @@ window.cityGuide = {
           "约 180 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "万福台位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/30/C06.webp",
+      "imageAlt": "佛山 · 万福台，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7639221-wanfutai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7639221-wanfutai"
-      }
+      ]
     },
     {
       "id": "C07",

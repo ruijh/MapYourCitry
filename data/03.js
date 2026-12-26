@@ -112,21 +112,17 @@ window.cityGuide = {
           "约 20.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "伊岭岩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/A02.webp",
+      "imageAlt": "南宁 · 伊岭岩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711124-yilingyan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711124-yilingyan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -158,21 +154,17 @@ window.cityGuide = {
           "约 10.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "良凤江国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/A03.webp",
+      "imageAlt": "南宁 · 良凤江国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711827-liangfengjiangguojiasen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711827-liangfengjiangguojiasen"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -204,21 +196,17 @@ window.cityGuide = {
           "约 20.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "凤凰谷景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/A04.webp",
+      "imageAlt": "南宁 · 凤凰谷景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709786-fenghuanggujingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709786-fenghuanggujingqu"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -289,21 +277,17 @@ window.cityGuide = {
           "约 21.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "大王滩风景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/A06.webp",
+      "imageAlt": "南宁 · 大王滩风景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713515-dawangtanjingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713515-dawangtanjingqu"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -455,21 +439,17 @@ window.cityGuide = {
           "约 5.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南宁动物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/B02.webp",
+      "imageAlt": "南宁 · 南宁动物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi701785-nanningdongwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi701785-nanningdongwuyuan"
-      }
+      ]
     },
     {
       "id": "B03",
@@ -501,21 +481,17 @@ window.cityGuide = {
           "约 2.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南宁人民公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/B03.webp",
+      "imageAlt": "南宁 · 南宁人民公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714642-nanningrenmingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714642-nanningrenmingongyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -547,21 +523,17 @@ window.cityGuide = {
           "约 5.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "广西药用植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/B04.webp",
+      "imageAlt": "南宁 · 广西药用植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702290-guangxiyaoyongzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702290-guangxiyaoyongzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -593,21 +565,17 @@ window.cityGuide = {
           "约 3.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "石门森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/B05.webp",
+      "imageAlt": "南宁 · 石门森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714376-shimensenlingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714376-shimensenlingongyuan"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -760,21 +728,17 @@ window.cityGuide = {
           "约 2.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南湖公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C01.webp",
+      "imageAlt": "南宁 · 南湖公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711118-nanhugongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711118-nanhugongyuan"
-      }
+      ]
     },
     {
       "id": "C02",
@@ -808,21 +772,17 @@ window.cityGuide = {
           "约 2.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "金花茶公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C02.webp",
+      "imageAlt": "南宁 · 金花茶公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi701759-jinhuachagongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi701759-jinhuachagongyuan"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -854,21 +814,17 @@ window.cityGuide = {
           "约 1.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "广西科技馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C03.webp",
+      "imageAlt": "南宁 · 广西科技馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5222610-guangxikejiguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5222610-guangxikejiguan"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -900,21 +856,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "广西博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C04.webp",
+      "imageAlt": "南宁 · 广西博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740638-guangxizhuangzuzizhiqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740638-guangxizhuangzuzizhiqu"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -946,21 +898,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "民族文物苑位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C05.webp",
+      "imageAlt": "南宁 · 民族文物苑，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708819-minzuwenwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708819-minzuwenwuyuan"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -992,21 +940,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "民生广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C06.webp",
+      "imageAlt": "南宁 · 民生广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi716494-minshengguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi716494-minshengguangchang"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1038,21 +982,17 @@ window.cityGuide = {
           "约 1.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "邓颖超纪念馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/03/C07.webp",
+      "imageAlt": "南宁 · 邓颖超纪念馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702955-dengyingchaojinianguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702955-dengyingchaojinianguan"
-      }
+      ]
     },
     {
       "id": "C08",

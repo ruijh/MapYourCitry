@@ -112,21 +112,17 @@ window.cityGuide = {
           "约 17.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "同里古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/A02.webp",
+      "imageAlt": "苏州 · 同里古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714632-tongliguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714632-tongliguzhen"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 17.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "锦溪古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/A04.webp",
+      "imageAlt": "苏州 · 锦溪古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705495-jinxiguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705495-jinxiguzhen"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -298,21 +290,17 @@ window.cityGuide = {
           "约 17.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "甪直古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/A06.webp",
+      "imageAlt": "苏州 · 甪直古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703954-luzhiguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703954-luzhiguzhen"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -710,21 +698,17 @@ window.cityGuide = {
           "约 6.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "月光码头位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/B07.webp",
+      "imageAlt": "苏州 · 月光码头，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7524240-yueguangmatou"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7524240-yueguangmatou"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -885,21 +869,17 @@ window.cityGuide = {
           "约 1.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "山塘街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/C03.webp",
+      "imageAlt": "苏州 · 山塘街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704582-shantangjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704582-shantangjie"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -931,21 +911,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "平江路历史街区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/C04.webp",
+      "imageAlt": "苏州 · 平江路历史街区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740205-pingjianglulishijiequ"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740205-pingjianglulishijiequ"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -1069,21 +1045,17 @@ window.cityGuide = {
           "约 930 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "北塔报恩寺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/21/C07.webp",
+      "imageAlt": "苏州 · 北塔报恩寺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi703036-beitabaoensi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi703036-beitabaoensi"
-      }
+      ]
     },
     {
       "id": "C08",

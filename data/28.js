@@ -341,21 +341,17 @@ window.cityGuide = {
           "约 5.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "镜湖国家城市湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/A07.webp",
+      "imageAlt": "绍兴 · 镜湖国家城市湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709077-jinghuguojiachengshishi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709077-jinghuguojiachengshishi"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -524,21 +520,17 @@ window.cityGuide = {
           "约 950 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "书圣故里位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/B03.webp",
+      "imageAlt": "绍兴 · 书圣故里，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7469358-shushenggulilishijiequ"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7469358-shushenggulilishijiequ"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -570,21 +562,17 @@ window.cityGuide = {
           "约 3.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "会稽山风景区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/B04.webp",
+      "imageAlt": "绍兴 · 会稽山风景区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704104-kuaijishanfengjingqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704104-kuaijishanfengjingqu"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -745,21 +733,17 @@ window.cityGuide = {
           "约 5.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "宛委山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/B08.webp",
+      "imageAlt": "绍兴 · 宛委山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7528153-wanweishan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7528153-wanweishan"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -930,21 +914,17 @@ window.cityGuide = {
           "约 420 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "三味书屋位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/C04.webp",
+      "imageAlt": "绍兴 · 三味书屋，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740870-sanweishuwu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740870-sanweishuwu"
-      }
+      ]
     },
     {
       "id": "C05",
@@ -976,21 +956,17 @@ window.cityGuide = {
           "约 580 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "百草园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/C05.webp",
+      "imageAlt": "绍兴 · 百草园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705336-baicaoyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705336-baicaoyuan"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -1067,21 +1043,17 @@ window.cityGuide = {
           "约 780 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "青藤书屋位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/28/C07.webp",
+      "imageAlt": "绍兴 · 青藤书屋，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710191-qingtengshuwu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710191-qingtengshuwu"
-      }
+      ]
     },
     {
       "id": "C08",

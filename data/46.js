@@ -112,21 +112,17 @@ window.cityGuide = {
           "约 11.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "小梅沙位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/46/A02.webp",
+      "imageAlt": "深圳 · 小梅沙，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5852825-xiaomeisha"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5852825-xiaomeisha"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -436,21 +432,17 @@ window.cityGuide = {
           "约 6.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "红树林位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/46/B01.webp",
+      "imageAlt": "深圳 · 红树林，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704878-hongshulin"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704878-hongshulin"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -1056,21 +1048,17 @@ window.cityGuide = {
           "约 1.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "深圳世界金融中心位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/46/C07.webp",
+      "imageAlt": "深圳 · 深圳世界金融中心，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7568995-shenzhenshijiejinrong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7568995-shenzhenshijiejinrong"
-      }
+      ]
     }
   ],
   "areas": [

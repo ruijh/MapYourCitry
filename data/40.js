@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 15.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "抱犊寨位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/40/A02.webp",
+      "imageAlt": "石家庄 · 抱犊寨，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705871-baoduzhai"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705871-baoduzhai"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -332,21 +328,17 @@ window.cityGuide = {
           "约 14.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "西山森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/40/A07.webp",
+      "imageAlt": "石家庄 · 西山森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707194-xishansenlingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707194-xishansenlingongyuan"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -378,21 +370,17 @@ window.cityGuide = {
           "约 10.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "毗卢寺博物院位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/40/A08.webp",
+      "imageAlt": "石家庄 · 毗卢寺博物院，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706170-pilusi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706170-pilusi"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -426,21 +414,17 @@ window.cityGuide = {
           "约 5.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "水上公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/40/B01.webp",
+      "imageAlt": "石家庄 · 水上公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704799-shuishanggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704799-shuishanggongyuan"
-      }
+      ]
     },
     {
       "id": "B02",

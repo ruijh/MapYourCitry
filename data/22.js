@@ -292,21 +292,17 @@ window.cityGuide = {
           "约 7.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "涂鸦一条街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/A06.webp",
+      "imageAlt": "重庆 · 涂鸦一条街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7527173-tuyayitiaojie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7527173-tuyayitiaojie"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -377,21 +373,17 @@ window.cityGuide = {
           "约 2.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "歌乐山国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/A08.webp",
+      "imageAlt": "重庆 · 歌乐山国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704498-geleshanguojiasenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704498-geleshanguojiasenlingong"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -423,21 +415,17 @@ window.cityGuide = {
           "约 2.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南山一棵树观景台位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/B01.webp",
+      "imageAlt": "重庆 · 南山一棵树观景台，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5741124-nanshanyikeshuguanjing"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5741124-nanshanyikeshuguanjing"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -516,21 +504,17 @@ window.cityGuide = {
           "约 4.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南山植物园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/B03.webp",
+      "imageAlt": "重庆 · 南山植物园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714788-nanshanzhiwuyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714788-nanshanzhiwuyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -681,21 +665,17 @@ window.cityGuide = {
           "约 1.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "弹子石老街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/B07.webp",
+      "imageAlt": "重庆 · 弹子石老街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10095004-zhangjiahuidanzishilao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10095004-zhangjiahuidanzishilao"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -817,21 +797,17 @@ window.cityGuide = {
           "约 890 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "解放碑步行街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/C02.webp",
+      "imageAlt": "重庆 · 解放碑步行街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi722856-jiefangbeibuxingjie"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi722856-jiefangbeibuxingjie"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -863,21 +839,17 @@ window.cityGuide = {
           "约 1.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "朝天门广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/C03.webp",
+      "imageAlt": "重庆 · 朝天门广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi722935-chaotianmenguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi722935-chaotianmenguangchang"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -1003,21 +975,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "山城步道位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/22/C06.webp",
+      "imageAlt": "重庆 · 山城步道，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5741121-shanchengbudao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5741121-shanchengbudao"
-      }
+      ]
     },
     {
       "id": "C07",

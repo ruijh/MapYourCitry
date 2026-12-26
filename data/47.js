@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 15.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "拉萨河位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/47/A01.webp",
+      "imageAlt": "拉萨 · 拉萨河，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7483234-lasahe"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7483234-lasahe"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -195,21 +191,17 @@ window.cityGuide = {
           "约 3.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "娘热民俗风情园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/47/A04.webp",
+      "imageAlt": "拉萨 · 娘热民俗风情园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706859-niangreminsufengqingyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706859-niangreminsufengqingyuan"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -495,21 +487,17 @@ window.cityGuide = {
           "约 2.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "仙足岛位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/47/B04.webp",
+      "imageAlt": "拉萨 · 仙足岛，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7587482-xianzudao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7587482-xianzudao"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -844,21 +832,17 @@ window.cityGuide = {
           "约 2.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "罗布林卡位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/47/C04.webp",
+      "imageAlt": "拉萨 · 罗布林卡，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi712209-luobulinka"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi712209-luobulinka"
-      }
+      ]
     },
     {
       "id": "C05",

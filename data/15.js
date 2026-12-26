@@ -114,21 +114,17 @@ window.cityGuide = {
           "约 12.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄岛金沙滩位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/A02.webp",
+      "imageAlt": "青岛 · 黄岛金沙滩，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5740219-huangdaojinshatan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5740219-huangdaojinshatan"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -205,21 +201,17 @@ window.cityGuide = {
           "约 17.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "崂山九水游览区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/A04.webp",
+      "imageAlt": "青岛 · 崂山九水游览区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713252-laoshanjiushuiyoulanqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713252-laoshanjiushuiyoulanqu"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -251,21 +243,17 @@ window.cityGuide = {
           "约 11.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "青岛世界园艺博览园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/A05.webp",
+      "imageAlt": "青岛 · 青岛世界园艺博览园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7469681-qingdaoshijieyuanyibo"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7469681-qingdaoshijieyuanyibo"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -297,21 +285,17 @@ window.cityGuide = {
           "约 23.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "珠山国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/A06.webp",
+      "imageAlt": "青岛 · 珠山国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715022-zhushanguojiasenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715022-zhushanguojiasenlingong"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -597,21 +581,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "情人坝位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/B05.webp",
+      "imageAlt": "青岛 · 情人坝，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7525622-qingrenba"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7525622-qingrenba"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -643,21 +623,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "青岛市音乐广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/B06.webp",
+      "imageAlt": "青岛 · 青岛市音乐广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7561887-yinleguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7561887-yinleguangchang"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -689,21 +665,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "第三海水浴场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/B07.webp",
+      "imageAlt": "青岛 · 第三海水浴场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi702686-disanhaishuiyuchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi702686-disanhaishuiyuchang"
-      }
+      ]
     },
     {
       "id": "B08",
@@ -735,21 +707,17 @@ window.cityGuide = {
           "约 1.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "湛山寺位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/B08.webp",
+      "imageAlt": "青岛 · 湛山寺，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713015-zhanshansi"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713015-zhanshansi"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -969,21 +937,17 @@ window.cityGuide = {
           "约 1.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "圣弥厄尔教堂位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/C05.webp",
+      "imageAlt": "青岛 · 圣弥厄尔教堂，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi716176-shengmieerjiaotang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi716176-shengmieerjiaotang"
-      }
+      ]
     },
     {
       "id": "C06",
@@ -1107,21 +1071,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "小鱼山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/15/C08.webp",
+      "imageAlt": "青岛 · 小鱼山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi701971-xiaoyushangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi701971-xiaoyushangongyuan"
-      }
+      ]
     }
   ],
   "areas": [

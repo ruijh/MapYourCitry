@@ -67,21 +67,17 @@ window.cityGuide = {
           "约 34.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "兴隆山自然保护区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/A01.webp",
+      "imageAlt": "兰州 · 兴隆山自然保护区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi710067-xinglongshanziranbaohu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi710067-xinglongshanziranbaohu"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -150,21 +146,17 @@ window.cityGuide = {
           "约 5.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "兰州银滩湿地公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/A03.webp",
+      "imageAlt": "兰州 · 兰州银滩湿地公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711771-yintanshidigongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711771-yintanshidigongyuan"
-      }
+      ]
     },
     {
       "id": "A04",
@@ -243,21 +235,17 @@ window.cityGuide = {
           "约 5.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "仁寿山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/A05.webp",
+      "imageAlt": "兰州 · 仁寿山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704391-renshoushangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704391-renshoushangongyuan"
-      }
+      ]
     },
     {
       "id": "A06",
@@ -289,21 +277,17 @@ window.cityGuide = {
           "约 16.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "石佛沟国家森林公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/A06.webp",
+      "imageAlt": "兰州 · 石佛沟国家森林公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709513-shifogouguojiasenlingong"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709513-shifogouguojiasenlingong"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -335,21 +319,17 @@ window.cityGuide = {
           "约 24.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "河口古镇位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/A07.webp",
+      "imageAlt": "兰州 · 河口古镇，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi10023063-hekouguzhen"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi10023063-hekouguzhen"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -507,21 +487,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "雁滩公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/B03.webp",
+      "imageAlt": "兰州 · 雁滩公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713185-yantangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713185-yantangongyuan"
-      }
+      ]
     },
     {
       "id": "B04",
@@ -553,21 +529,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "兰山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/B04.webp",
+      "imageAlt": "兰州 · 兰山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704075-lanshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704075-lanshangongyuan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -636,21 +608,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "八路军兰州办事处纪念馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/B06.webp",
+      "imageAlt": "兰州 · 八路军兰州办事处纪念馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi714213-balujunlanzhoubanshichu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi714213-balujunlanzhoubanshichu"
-      }
+      ]
     },
     {
       "id": "B07",
@@ -802,21 +770,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "白塔山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/C02.webp",
+      "imageAlt": "兰州 · 白塔山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709285-baitashangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709285-baitashangongyuan"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -848,21 +812,17 @@ window.cityGuide = {
           "约 1.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黄河母亲雕塑位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/C03.webp",
+      "imageAlt": "兰州 · 黄河母亲雕塑，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705994-huanghemuqindiaosu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705994-huanghemuqindiaosu"
-      }
+      ]
     },
     {
       "id": "C04",
@@ -976,21 +936,17 @@ window.cityGuide = {
           "约 1.6 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "小西湖位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/C06.webp",
+      "imageAlt": "兰州 · 小西湖，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi713832-xiaoxihu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi713832-xiaoxihu"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1022,21 +978,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "兰州市博物馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/49/C07.webp",
+      "imageAlt": "兰州 · 兰州市博物馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5128502-lanzhoushibowuguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5128502-lanzhoushibowuguan"
-      }
+      ]
     },
     {
       "id": "C08",

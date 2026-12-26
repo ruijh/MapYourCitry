@@ -69,21 +69,17 @@ window.cityGuide = {
           "约 9.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中山詹园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/17/A01.webp",
+      "imageAlt": "中山 · 中山詹园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi711797-zhongshanzhanyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi711797-zhongshanzhanyuan"
-      }
+      ]
     },
     {
       "id": "A02",
@@ -160,21 +156,17 @@ window.cityGuide = {
           "约 14.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中山影视城位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/17/A03.webp",
+      "imageAlt": "中山 · 中山影视城，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi707619-zhongshanyingshicheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi707619-zhongshanyingshicheng"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -208,21 +200,17 @@ window.cityGuide = {
           "约 3.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "紫马岭公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/17/B01.webp",
+      "imageAlt": "中山 · 紫马岭公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705653-zimalinggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705653-zimalinggongyuan"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -329,21 +317,17 @@ window.cityGuide = {
           "约 4.1 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "中山科学馆位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/17/B04.webp",
+      "imageAlt": "中山 · 中山科学馆，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705340-zhongshankexueguan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705340-zhongshankexueguan"
-      }
+      ]
     },
     {
       "id": "B05",
@@ -494,21 +478,17 @@ window.cityGuide = {
           "约 740 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "岐江公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/17/C02.webp",
+      "imageAlt": "中山 · 岐江公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5222389-qijianggongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5222389-qijianggongyuan"
-      }
+      ]
     },
     {
       "id": "C03",

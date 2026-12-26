@@ -206,21 +206,17 @@ window.cityGuide = {
           "约 11.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "横琴石博园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/11/A04.webp",
+      "imageAlt": "珠海 · 横琴石博园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708242-shiboyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708242-shiboyuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -252,21 +248,17 @@ window.cityGuide = {
           "约 2.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "圆明新园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/11/B01.webp",
+      "imageAlt": "珠海 · 圆明新园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi706555-yuanmingxinyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi706555-yuanmingxinyuan"
-      }
+      ]
     },
     {
       "id": "B02",
@@ -437,21 +429,17 @@ window.cityGuide = {
           "约 3.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "九洲岛位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/11/B05.webp",
+      "imageAlt": "珠海 · 九洲岛，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704741-jiuzhoudao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704741-jiuzhoudao"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -641,21 +629,17 @@ window.cityGuide = {
           "约 950 米"
         ]
       ],
-      "image": null,
-      "imageAlt": "海滨公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/11/C02.webp",
+      "imageAlt": "珠海 · 海滨公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708802-haibingongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708802-haibingongyuan"
-      }
+      ]
     },
     {
       "id": "C03",
@@ -687,21 +671,17 @@ window.cityGuide = {
           "约 1.2 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "景山公园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/11/C03.webp",
+      "imageAlt": "珠海 · 景山公园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705646-jingshangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705646-jingshangongyuan"
-      }
+      ]
     },
     {
       "id": "C04",

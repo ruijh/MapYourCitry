@@ -112,21 +112,17 @@ window.cityGuide = {
           "约 33.5 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "金石滩度假区位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/A02.webp",
+      "imageAlt": "大连 · 金石滩度假区，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi704174-jinshitandujiaqu"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi704174-jinshitandujiaqu"
-      }
+      ]
     },
     {
       "id": "A03",
@@ -203,21 +199,17 @@ window.cityGuide = {
           "约 3.0 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "渔人码头位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/A04.webp",
+      "imageAlt": "大连 · 渔人码头，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi9140999-yurenmatou"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi9140999-yurenmatou"
-      }
+      ]
     },
     {
       "id": "A05",
@@ -296,21 +288,17 @@ window.cityGuide = {
           "约 3.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "傅家庄海滨浴场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/A06.webp",
+      "imageAlt": "大连 · 傅家庄海滨浴场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi705127-fujiazhuanghaibinyuchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi705127-fujiazhuanghaibinyuchang"
-      }
+      ]
     },
     {
       "id": "A07",
@@ -344,21 +332,17 @@ window.cityGuide = {
           "约 2.9 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "黑石礁位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/A07.webp",
+      "imageAlt": "大连 · 黑石礁，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi708743-heishijiao"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi708743-heishijiao"
-      }
+      ]
     },
     {
       "id": "A08",
@@ -390,21 +374,17 @@ window.cityGuide = {
           "约 15.4 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "龙王塘樱花园位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/A08.webp",
+      "imageAlt": "大连 · 龙王塘樱花园，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi709478-longwangtangyinghuayuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi709478-longwangtangyinghuayuan"
-      }
+      ]
     },
     {
       "id": "B01",
@@ -616,21 +596,17 @@ window.cityGuide = {
           "约 2.7 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "东方威尼斯水城位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/B05.webp",
+      "imageAlt": "大连 · 东方威尼斯水城，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi5345697-dongfangweinisishuicheng"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi5345697-dongfangweinisishuicheng"
-      }
+      ]
     },
     {
       "id": "B06",
@@ -754,21 +730,17 @@ window.cityGuide = {
           "约 2.8 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "莲花山位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/B08.webp",
+      "imageAlt": "大连 · 莲花山，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi18714781-lianhuashangongyuan"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi18714781-lianhuashangongyuan"
-      }
+      ]
     },
     {
       "id": "C01",
@@ -1019,21 +991,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "南山风情街位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/C06.webp",
+      "imageAlt": "大连 · 南山风情街，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi7525670-nanshanlu:youfengqing"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi7525670-nanshanlu:youfengqing"
-      }
+      ]
     },
     {
       "id": "C07",
@@ -1110,21 +1078,17 @@ window.cityGuide = {
           "约 1.3 公里"
         ]
       ],
-      "image": null,
-      "imageAlt": "海军广场位置示意",
-      "imageCaption": "位置示意",
-      "imageKind": "外链",
+      "image": "../assets/07/C08.webp",
+      "imageAlt": "大连 · 海军广场，AI 场景示意",
+      "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
+      "imageKind": "AI",
       "imageSource": null,
       "sources": [
         {
           "title": "去哪儿网 · 景点介绍与实景照片",
           "url": "https://travel.qunar.com/p-oi715294-haijunguangchang"
         }
-      ],
-      "external": {
-        "title": "查看原站照片",
-        "url": "https://travel.qunar.com/p-oi715294-haijunguangchang"
-      }
+      ]
     }
   ],
   "areas": [
