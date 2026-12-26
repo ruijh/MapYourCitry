@@ -72,12 +72,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi10010958-zhaojunbowuyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A02",
@@ -190,12 +185,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi3727690-nanhushidigongyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A05",
@@ -433,12 +423,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi705416-qinggongzhufu"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B03",
@@ -795,12 +780,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi711485-wutasi"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C04",
@@ -839,12 +819,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi5219796-saishanglaojie"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C05",

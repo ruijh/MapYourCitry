@@ -72,12 +72,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7524252-zhengzhouhuanghewenhua"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A02",
@@ -114,12 +109,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi3762955-zhongguolu:huabolanyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A03",
@@ -156,12 +146,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7645726-zhengzhouzhiwuyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A04",
@@ -200,12 +185,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7527033-huanghebowuguan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A05",
@@ -324,12 +304,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi720667-huanghebeilin"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A08",
@@ -452,12 +427,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi703786-zhengzhoushidongwuyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B03",
@@ -494,12 +464,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7468992-zhongyuanfuta"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B04",
@@ -536,12 +501,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi23351979-ruiguangchuangyigongchang"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B05",

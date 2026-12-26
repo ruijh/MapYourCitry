@@ -72,12 +72,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi710011-leiqionghaikouhuoshan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A02",
@@ -114,12 +109,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7469832-guanlanhuhuayifengxiao"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A03",
@@ -158,12 +148,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi710309-jiarihaitan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A04",
@@ -200,12 +185,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi713810-hainanredaiyeshengdong"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A05",
@@ -244,12 +224,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi715998-dongzhaiganghongshulin"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A06",
@@ -286,12 +261,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi7469803-xihaiandaizhuanggongyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A07",
@@ -328,12 +298,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi5740427-guilinyanghaibinlu:you"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A08",
@@ -589,12 +554,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi5740425-xixiuhaitan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B06",
@@ -631,12 +591,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi702820-qiongtaishuyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B07",
@@ -847,12 +802,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi5740979-haikouzhonglou"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C04",
@@ -1019,12 +969,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi703551-xitianmiao"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C08",

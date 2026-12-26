@@ -172,9 +172,9 @@
       else ui.panelTitle.focus({ preventScroll: true });
     }
 
-    function makeLink(source, label) {
+    function makeLink(source) {
       if (!source?.url || !/^https?:\/\//i.test(source.url)) return null;
-      const link = element('a', '', label || source.title || '资料来源');
+      const link = element('a', '', source.title || '资料来源');
       link.href = source.url;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
@@ -182,23 +182,6 @@
     }
 
     function addPhoto(spot, article) {
-      if (spot.external) {
-        const source = makeLink(spot.external, '');
-        source.className = 'source-preview';
-        source.textContent = '';
-        source.setAttribute('aria-label', '在原站查看' + spot.name + '照片');
-        const map = element('img');
-        map.src = maps.get(spot.map).image;
-        map.alt = '';
-        map.style.objectPosition = (spot.x*100)+'% '+(spot.y*100)+'%';
-        map.style.transformOrigin = map.style.objectPosition;
-        const pin = element('span','source-pin',spot.id);
-        pin.style.left = clamp(spot.x*100,9,91)+'%';
-        pin.style.top = clamp(spot.y*100,12,83)+'%';
-        source.append(map,pin,element('span','photo-cta','查看原站照片 ↗'));
-        article.append(source, element('p','photo-caption','景点位置示意 · 照片由去哪儿网提供外链'));
-        return;
-      }
       if (!spot.image) return;
       const figure = element('figure');
       const frame = element('div', 'photo-frame');
@@ -284,17 +267,14 @@
         number.setAttribute('aria-hidden', 'true');
         updateColor(number, spot);
         const info = element('span');
-        info.append(element('span', 'index-name', spot.name), element('span', 'index-area', spot.area+(spot.imageKind==='AI'?' · AI 示意':spot.external?' · 图片外链':'')));
+        const area = spot.area + (spot.imageKind === 'AI' ? ' · AI 示意' : '');
+        info.append(element('span', 'index-name', spot.name), element('span', 'index-area', area));
         const region = element('span', 'index-region', '›');
         region.title = maps.get(spot.map).name;
         region.setAttribute('aria-hidden', 'true');
         const pic=element('img','preview');
         pic.loading = 'lazy';
         pic.src=spot.image || maps.get(spot.map).image;
-        if (spot.external) {
-          pic.style.objectPosition=(spot.x*100)+'% '+(spot.y*100)+'%';
-          pic.title='位置示意，详情页可查看原站照片';
-        }
         pic.alt='';
         pic.decoding='async';
         if(spot.imageKind==='AI')pic.title='AI 场景示意';

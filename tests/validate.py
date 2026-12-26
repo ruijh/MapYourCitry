@@ -45,6 +45,7 @@ for path in root.rglob("*.html"):
 
 for city in sorted((root / "cities").glob("*.html")):
     raw = (root / "data" / (city.stem + ".js")).read_text("utf-8")
+    assert "travel.qunar.com" not in raw.lower(), city
     obj = json.loads(raw.strip().removeprefix("window.cityGuide = ").removesuffix(";"))
     keys = {str(s["id"]) for s in obj["spots"]}
     assert len(keys) == len(obj["spots"])
@@ -60,11 +61,8 @@ for city in sorted((root / "cities").glob("*.html")):
         for attr in ("image", "thumb"):
             if s.get(attr):
                 check(city, s[attr])
-        if not s.get("image"):
-            assert s["external"]["url"].startswith("https://travel.qunar.com/")
-            media["linked"] += 1
-        else:
-            media["local"] += 1
+        assert s.get("image") and not s.get("external"), (city, s["id"])
+        media["local"] += 1
     for name, route in obj.get("paths", []):
         assert name and all(str(item) in keys for item in route)
 

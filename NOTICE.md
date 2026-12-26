@@ -6,7 +6,7 @@
 - 底图使用 [OpenFreeMap](https://openfreemap.org/) 提供的矢量数据，© [OpenMapTiles](https://openmaptiles.org/)，© [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，数据库采用 ODbL。西安图层还引用了 [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，具体署名见网页底图。
 - 景点名称、参考位置和部分介绍参考 [kuzzh/spotmap](https://github.com/kuzzh/spotmap)，保留其 MIT 许可如下。不同来源的地理信息以景点详情标注为准。
 - 收录的摄影作品来自 Wikimedia Commons，网页对部分照片进行裁切、缩放和格式转换。相应版本沿用每张原图标注的许可。CC BY 和 CC BY-SA 等许可证见 [credits.html](credits.html)。
-- 景点资料中的第三方网页链接供查阅，索引参考 [China City Attraction Details](https://www.kaggle.com/datasets/audreyhengruizhang/china-city-attraction-details)。307 处原先提供照片外链的景点已补充 AI 场景示意，第三方原站仍可通过资料链接访问。
+- 部分景点资料索引参考 [China City Attraction Details](https://www.kaggle.com/datasets/audreyhengruizhang/china-city-attraction-details)。307 处原先提供照片外链的景点已补充 AI 场景示意。
 - AI 生成的旅行插画随页面提供，仅作场景示意。可查看[配图提示词](prompts.txt)。
 - 城市标记、路线和季节描述供行程规划参考，不用于导航。第三方品牌和商标归各权利人所有。
 

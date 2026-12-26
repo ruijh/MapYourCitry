@@ -114,12 +114,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi3725044-nantongyuanyibolanyuan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "A03",
@@ -247,12 +242,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi9533244-nantongdaxue"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "B03",
@@ -527,12 +517,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi719560-shenshouyishuguan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C04",
@@ -569,12 +554,7 @@ window.cityGuide = {
       "imageCaption": "AI 场景示意 · 根据景点资料与城市风格绘制",
       "imageKind": "AI",
       "imageSource": null,
-      "sources": [
-        {
-          "title": "去哪儿网 · 景点介绍与实景照片",
-          "url": "https://travel.qunar.com/p-oi722398-nantongshigeyiyishuguan"
-        }
-      ]
+      "sources": []
     },
     {
       "id": "C05",
